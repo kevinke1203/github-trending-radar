@@ -1,5 +1,65 @@
 // Editorial notes based on the linked repositories' READMEs. Suggestions are not test results.
 export const guides = {
+  "Panniantong/Agent-Reach": {
+    zh: "让 AI 助手搜索和阅读小红书、B 站等平台的内容",
+    en: "Let AI assistants search and read posts across social platforms",
+  },
+  "HeyPuter/everything": {
+    zh: "用开源办公软件编辑文档、表格和幻灯片",
+    en: "Open-source alternatives to document, spreadsheet and slide editors",
+  },
+  "openai/whisper": {
+    zh: "把多种语言的录音转成文字",
+    en: "Transcribe speech in multiple languages",
+  },
+  "NVIDIA/warp": {
+    zh: "用 Python 调用 GPU 加速物理仿真",
+    en: "Run GPU-accelerated physics simulations in Python",
+  },
+  "Ray-lea/Argus": {
+    zh: "查看 Windows 进程，找出占用资源过多的程序",
+    en: "See which Windows processes are using the most resources",
+  },
+  "BaaRai/ARTEX": {
+    zh: "用 AI 自动执行软件安全测试并整理检测报告",
+    en: "Run automated security tests and document the findings",
+  },
+  "VoltAgent/awesome-design-md": {
+    zh: "收集网站设计规范，供 AI 生成风格一致的页面",
+    en: "Find design guidelines for generating consistent interfaces with AI",
+  },
+  "mvanhorn/last30days-skill": {
+    zh: "汇总多个平台上关于同一话题的近期讨论",
+    en: "Summarize recent discussions about a topic across social platforms",
+  },
+  "mksglu/context-mode": {
+    zh: "在本机筛选工具输出，减少编程助手要读的内容",
+    en: "Filter tool output locally before sending it to a coding assistant",
+  },
+  "cursor/plugins": {
+    zh: "用 Cursor 官方插件审查代码、协作开发",
+    en: "Find official Cursor plugins for code review and collaboration",
+  },
+  "langbot-app/LangBot": {
+    zh: "把 AI 客服和群助手接入微信、飞书等聊天平台",
+    en: "Connect AI chatbots to messaging apps such as WeChat and Slack",
+  },
+  "jesdga95/basalt": {
+    zh: "用 NVIDIA Blackwell 显卡在本机运行大语言模型",
+    en: "Run language models locally on NVIDIA Blackwell GPUs",
+  },
+  "agegr/pi-web": {zh:"在浏览器里使用 pi 编程助手", en:"Use the pi coding agent in a web browser"},
+  "lusor-ai/lusor": {zh:"让 AI 助手操作云端的苹果和安卓真机", en:"Let AI agents interact with real phones in the cloud"},
+  "immich-app/immich": {zh:"在自己的服务器上备份和管理照片、视频", en:"Back up photos and videos on your own server"},
+  "p-e-w/heretic": {zh:"无需重新训练就能调整语言模型的回答倾向", en:"Adjust language model behavior without retraining"},
+  "shanraisshan/claude-code-best-practice": {zh:"汇总用 Claude Code 编写和维护代码的实用技巧", en:"Browse practical tips for developing software with Claude Code"},
+  "unslothai/unsloth": {zh:"在本机训练和运行语言模型与图像生成模型", en:"Train and run language and image models locally"},
+  "openai/plugins": {zh:"查找 OpenAI 发布的插件", en:"Browse plugins from OpenAI"},
+  "google-gemini/gemini-skills": {zh:"让编程助手按官方示例接入 Gemini 服务", en:"Help coding assistants integrate Gemini using official examples"},
+  "mrdoob/three.js": {zh:"用 JavaScript 在网页中绘制三维场景", en:"Build 3D scenes in a web browser with JavaScript"},
+  "jundot/omlx": {zh:"在苹果芯片的 Mac 上运行和管理本地大模型", en:"Serve and manage language models on Apple silicon Macs"},
+  "Wan-Video/Wan2.2": {zh:"根据文字或图片生成视频", en:"Generate videos from text or images"},
+  "wondelai/skills": {zh:"让 AI 助手用书中的方法分析商业和设计问题", en:"Apply methods from books to business and design tasks with AI"},
   "NVIDIA/NOCA": {
     zh: "记录并比较智能体操作电脑的每个步骤",
     en: "Record and compare how agents use a desktop",
@@ -19,8 +79,8 @@ export const guides = {
     tryEn: "Generate desktop and mobile layouts for one report. Check whether the key number still stands out on a small screen.",
   },
   "google/GNM": {
-    zh: "用参数描述三维人体形状，并从图像拟合头部",
-    en: "Model 3D body shapes and fit a head model to an image",
+    zh: "从一张照片重建三维头部模型",
+    en: "Reconstruct a 3D head model from a photograph",
     tryZh: "对照项目的头部模型和全身模型示例，看看各自能调整哪些部位。",
     tryEn: "Compare the head and full-body examples to see which parts of each model you can adjust.",
   },
@@ -73,13 +133,13 @@ export const guides = {
     tryEn: "Start a small documentation edit on your computer, then open the same thread on your phone and review the diff.",
   },
   "kalil0321/reverse-api-engineer": {
-    zh: "根据浏览器请求记录生成带类型的接口客户端",
+    zh: "把浏览器里的请求记录转成接口调用代码",
     en: "Generate typed API clients from browser request logs",
     tryZh: "对照文档核对支持的编程语言，再确认自有项目允许处理哪些请求数据。",
     tryEn: "Check the supported languages and review which request data your own project allows you to process.",
   },
   "google-gemini/demolab": {
-    zh: "复用 Gemini 团队制作网页和交互演示的设计技能",
+    zh: "用 Gemini 制作网页和交互演示",
     en: "Explore the Gemini team’s skills for web design and interactive demos",
     tryZh: "用一份旧需求重做网站首屏，比较新旧两版的标题层级和主要按钮位置。",
     tryEn: "Reuse an old brief to redesign the first screen. Compare the heading hierarchy and placement of the primary button.",
@@ -151,8 +211,8 @@ export const guides = {
     tryEn: "Save three questions the agent got wrong as a test set. Change the prompt and compare the answers on the next run.",
   },
   "0x0funky/agent-sprite-forge": {
-    zh: "从一张角色设定图生成二维游戏动作素材",
-    en: "Turn a character design into animated sprites for 2D games",
+    zh: "用文字生成二维游戏角色、动作和地图",
+    en: "Generate 2D game characters, animations and maps from text",
     tryZh: "用原创角色做一组行走动作，循环播放时检查首尾两帧的脚步能否接上。",
     tryEn: "Make a walk cycle for an original character. Loop it and watch whether the foot placement matches at the seam.",
   },
@@ -181,7 +241,7 @@ export const guides = {
     tryEn: "Find two accessibility review skills in the catalog. Check whether both cover keyboard navigation.",
   },
   "NVIDIA/garak": {
-    zh: "评估大模型应用的幻觉等可靠性和安全问题",
+    zh: "检测大模型是否会编造答案或泄露信息",
     en: "Assess reliability and safety issues such as hallucinations in language model applications",
     tryZh: "阅读项目的评估说明，区分哪些结果能直接判断，哪些需要人工复核。",
     tryEn: "Review the assessment documentation and identify which findings need a human judgment.",
@@ -265,7 +325,7 @@ export const guides = {
     tryEn: "Switch between light and dark themes in the examples. Check whether disabled button labels remain legible.",
   },
   "opendatalab/MinerU": {
-    zh: "把 PDF 和办公文档中的图表、公式转成结构化内容",
+    zh: "提取 PDF 和办公文档里的图表与公式",
     en: "Extract tables, figures and equations from PDFs and Office documents",
     tryZh: "选一份有跨页表格的公开 PDF，对照原文检查表头是否重复、数据行是否遗漏。",
     tryEn: "Try a public PDF with a table spanning two pages. Check the output for duplicated headers or missing rows.",

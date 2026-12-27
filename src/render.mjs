@@ -16,32 +16,32 @@ function site(en, label, path, content, query = {}) {
 
 export function home(charts, en = false) {
   const t = (zh, english) => en ? english : zh
-  const week = t("本周涨星榜", "This week")
-  const month = t("本月涨星榜", "This month")
+  const sections = [
+    ["daily", t("今日涨星榜","Today"), t("今日新增","Today’s gain"), t("查看完整日榜 →","Full daily chart →")],
+    ["weekly", t("本周涨星榜","This week"), t("本周新增","Weekly gain"), t("查看完整周榜 →","Full weekly chart →")],
+    ["monthly", t("本月涨星榜","This month"), t("本月新增","Monthly gain"), t("查看完整月榜 →","Full monthly chart →")],
+  ]
   const anchor = title => "#" + title.toLowerCase().replaceAll(" ", "-")
   const lines = [
     t("# GitHub 涨星榜", "# GitHub Star Gainers"),
-    [t(`${charts.weekly.date} 更新`, `Updated ${charts.weekly.date}`),
-      link(week, anchor(week)), link(month, anchor(month)),
+    [t(`${charts.daily.date} 更新`, `Updated ${charts.daily.date}`),
+      ...sections.map(([,title]) => link(title, anchor(title))),
       link(t("日报归档", "Daily archive"), "./archive/README.md"),
       en ? link("中文", "./README.md") : link("English", "./README.en.md"),
     ].join("　·　"),
   ]
-  for (const period of ["weekly", "monthly"]) {
-    const weekly = period === "weekly"
-    const gain = weekly ? t("本周新增","Weekly gain") : t("本月新增","Monthly gain")
-    const more = weekly ? t("查看完整周榜 →","Full weekly chart →") : t("查看完整月榜 →","Full monthly chart →")
-    lines.push("## " + (weekly ? week : month), [
-      `| # | ${t("项目","Repository")} | ${gain} | ${t("总 Star","Total stars")} | ${t("语言","Language")} |`,
+  for (const [period, title, gain, more] of sections) {
+    lines.push("## " + title, [
+      `| # | ${t("项目与用途","Repository & purpose")} | ${gain} | ${t("总 Star","Total stars")} | ${t("语言","Language")} |`,
       "|---:|:---|---:|---:|:---|",
       ...charts[period].projects.map((p, i) => {
         const value = site(en, "+" + number(p.gained), "report/" + p.repo, "report", {utm_term:period})
-        return `| ${i+1} | ${repoLink(p.repo)} | **${value}** | ${number(p.stars)} | ${plain(p.language ?? "—")} |`
+        return `| ${i+1} | ${repoLink(p.repo)}<br>${plain(t(p.zh,p.en))} | **${value}** | ${number(p.stars)} | ${plain(p.language ?? "—")} |`
       }),
-    ].join("\n"), site(en, more, "trending", "board", {since:period}))
+    ].join("\n"), site(en, more, "trending", "board", period === "daily" ? {} : {since:period}))
   }
-  lines.push(t("按 GitHub Trending 周榜、月榜的新增 Star 排名前 10，每天北京时间 08:37 更新。点新增数看趋势。",
-    "Top 10 by stars gained on GitHub Trending’s weekly and monthly charts. Updated daily at 08:37 UTC+8. Click a gain for its history."),
+  lines.push(t("按 GitHub Trending 日榜、周榜和月榜的新增 Star 各取前 10。每天北京时间 08:37 更新，点新增数看趋势。",
+    "Top 10 by stars gained on GitHub Trending’s daily, weekly and monthly charts. Updated daily at 08:37 UTC+8. Click a gain for its history."),
     [site(en, t("用 starGrow 对比推广前后数据","Compare launch results on starGrow"), "tools/campaign-compare","tools",{utm_term:"growth-review"}),
       link(t("数据","Data"), "./data/periods.json"), link(t("统计方法","Methodology"), "./CONTRIBUTING.md")].join("　·　"))
   return lines.join("\n\n") + "\n"
@@ -123,7 +123,7 @@ export function digest(issue, { en = false, archived = false } = {}) {
     return plain(s.length > 100 ? s.slice(0,99) + "…" : s) || text("查看项目自述","Read the repository overview")
   }
   const nav = [
-    link(text("本周与本月涨星榜","Weekly & monthly charts"), root + (en ? "README.en.md" : "README.md")),
+    link(text("今日、本周与本月涨星榜","Daily, weekly & monthly charts"), root + (en ? "README.en.md" : "README.md")),
     en && link("中文日报", folder + day + ".md"),
     link(text("往期日报","All issues"), folder + "README.md"),
     link(text("搜索、收藏与对比","Search, save & compare"), root + "CONTRIBUTING.md"),
@@ -194,7 +194,7 @@ export function digest(issue, { en = false, archived = false } = {}) {
 }
 
 export function archive(issues) {
-  const lines = ["# 开源雷达 · 往期日报", "", `[本周与本月涨星榜](../README.md) · [最新一期](./${issues[0].day}.md) · [English](./latest.en.md)`]
+  const lines = ["# 开源雷达 · 往期日报", "", `[今日、本周与本月涨星榜](../README.md) · [最新一期](./${issues[0].day}.md) · [English](./latest.en.md)`]
   let month
   for (const {day, leaders, boards, featured} of issues) {
     if (month !== day.slice(0,7)) {

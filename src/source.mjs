@@ -59,15 +59,27 @@ export function parseSnapshot(html, day) {
   return parseRows(doc, "当日", day)
 }
 
-const labels = {weekly: "周", monthly: "月"}
+const periods = {
+  daily:   {unit:"日", prefix:"今日", query:""},
+  weekly:  {unit:"周", prefix:"本周", query:"?since=weekly"},
+  monthly: {unit:"月", prefix:"本月", query:"?since=monthly"},
+}
 
-export function parsePeriod(html, period) {
-  check(Object.hasOwn(labels, period), "周期无效")
+export function parsePeriod(html, period, descriptions) {
+  check(Object.hasOwn(periods, period), "周期无效")
   const doc = parse(html)
-  const unit = labels[period]
+  const {unit, prefix, query} = periods[period]
   check(one(doc, "h1").text.trim() === "GitHub Trending " + unit + "榜", "周期标题不符")
-  check(one(doc, '.trend-periods [aria-current="page"]').getAttribute("href") === "/zh/trending?since=" + period, "所选周期不符")
-  return parseRows(doc, "本" + unit)
+  check(one(doc, '.trend-periods [aria-current="page"]').getAttribute("href") === "/zh/trending" + query, "所选周期不符")
+  const chart = parseRows(doc, prefix)
+  if (descriptions) {
+    const rows = doc.querySelectorAll(".trend-board ol li.trend-row")
+    for (const p of chart.projects) {
+      const text = rows[p.rank - 1].querySelector(".trend-project p")?.text
+      if (text) descriptions.set(p.repo.toLowerCase(), text.slice(0, 512))
+    }
+  }
+  return chart
 }
 
 function parseRows(doc, prefix, day) {
@@ -103,9 +115,9 @@ export async function fetchSnapshot(day) {
   return parseSnapshot(await readTrending("/history/" + day), day)
 }
 
-export async function fetchPeriod(period) {
-  check(Object.hasOwn(labels, period), "周期无效")
-  return parsePeriod(await readTrending("?since=" + period), period)
+export async function fetchPeriod(period, descriptions) {
+  check(Object.hasOwn(periods, period), "周期无效")
+  return parsePeriod(await readTrending(periods[period].query), period, descriptions)
 }
 
 async function readTrending(path) {

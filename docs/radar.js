@@ -60,7 +60,7 @@ const current = () => issues[index]
 
 function navigation() {
   document.documentElement.lang = en ? "en" : "zh-CN"
-  document.title = t("开源雷达","Trending Radar")+" · "+(page==="periods"?t("本周与本月涨星榜","Weekly and monthly star gains"):current().day)
+  document.title = t("开源雷达","Trending Radar")+" · "+(page==="periods"?t("今日、本周和本月涨星榜","Daily, weekly and monthly star gains"):current().day)
   $("wordmark").textContent = t("开源雷达","Trending Radar")
   const labels = {periods:t("涨星榜","Rankings")}
   if(issues.length)Object.assign(labels,{daily:t("日报","Daily"),archive:t("项目库","Library"),saved:t("收藏夹","Saved")})
@@ -77,18 +77,22 @@ function navigation() {
 }
 
 function periodTable(period) {
-  const weekly=period==="weekly"
-  const title=weekly?t("本周涨星榜","This week"):t("本月涨星榜","This month")
+  const [title,full]={
+    daily:[t("今日涨星榜","Today"),"完整日榜"],
+    weekly:[t("本周涨星榜","This week"),"完整周榜"],
+    monthly:[t("本月涨星榜","This month"),"完整月榜"],
+  }[period]
   const snapshot=periods[period]
   const projects=snapshot?.projects?.slice(0,10) ?? []
   const maximum=projects[0]?.gained || 1
-  const link=ext(site("trending","board",{since:period}),t(weekly?"完整周榜":"完整月榜","Full chart")+icon("external",14))
+  const link=ext(site("trending","board",period==="daily"?{}:{since:period}),t(full,"Full chart")+icon("external",14))
   const rows=projects.map((p,i)=>{
     const [owner,repo]=p.repo.split("/")
     const name=ext(gh(p),`<span>${esc(owner)}/</span><wbr>${esc(repo)}`,"repo-link")
     const stats=site("report/"+p.repo,"report",{utm_term:period})
     const label=esc(p.repo+" "+gain(p)+t(" Star，查看增长趋势"," stars, view growth trend"))
-    return `<tr><td>${i+1}</td><th scope="row">${name}</th>
+    const purpose=esc(t(p.zh,p.en)||t("查看仓库自述","Read the project overview"))
+    return `<tr><td>${i+1}</td><th scope="row">${name}</th><td class="period-purpose">${purpose}</td>
       <td><a href="${stats}" class="period-gain" aria-label="${label}" title="${label}" target="_blank" rel="noopener noreferrer"
         style="--share:${(100*p.gained/maximum).toFixed(2)}%">${gain(p)}</a></td>
       <td>${count(p.stars)}</td></tr>`
@@ -96,7 +100,7 @@ function periodTable(period) {
   return `<section class="period-card" id="${period}">
     <div class="period-head"><h2 id="${period}-title">${title}${rows?`<small>TOP ${projects.length}</small>`:""}</h2>${link}</div>
     ${rows?`<table aria-labelledby="${period}-title">
-      <thead><tr><th scope="col">#</th><th scope="col">${t("仓库","Repository")}</th><th scope="col">${t("新增 Star","Gained")}</th><th scope="col">${t("总 Star","Total")}</th></tr></thead>
+      <thead><tr><th scope="col">#</th><th scope="col">${t("仓库","Repository")}</th><th scope="col" class="period-purpose">${t("一句话介绍","What it does")}</th><th scope="col">${t("新增 Star","Gained")}</th><th scope="col">${t("总 Star","Total")}</th></tr></thead>
       <tbody>${rows}</tbody></table>
       <p>${t("更新于","Updated")} <time>${esc(snapshot.date)}</time></p>`
       :`<p class="empty">${t("暂时没有数据，请查看完整榜单。","No snapshot yet. Open the full chart for live data.")}</p>`}
@@ -106,7 +110,7 @@ function periodTable(period) {
 function rankings() {
   $("periods").innerHTML=`<div class="period-intro"><h1>GitHub Trending</h1>
     <span>${t("按新增 Star 排序，点击新增数查看趋势","Ranked by stars gained. Select a gain to view its trend.")}</span></div>
-    <div class="period-grid">${periodTable("weekly")}${periodTable("monthly")}</div>`
+    <div class="period-grid">${periodTable("daily")}${periodTable("weekly")}${periodTable("monthly")}</div>`
   document.querySelector("footer").innerHTML=`<span>Trending Radar · starGrow</span>
     ${ext(site("tools/report","tools"),t("分析我的仓库","Analyze a repository")+icon("external",15))}
     ${ext(site("tools/campaign-compare","tools",{utm_term:"growth-review"}),t("对比推广前后数据","Compare launch metrics")+icon("external",15))}`

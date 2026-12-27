@@ -1,7 +1,7 @@
 {
   "name": "github-trending-radar",
   "version": "1.0.0",
-  "description": "Weekly and monthly star gainers on GitHub Trending, updated daily",
+  "description": "Daily, weekly and monthly GitHub star gainers with one-line project summaries",
   "type": "module",
   "private": true,
   "license": "MIT",

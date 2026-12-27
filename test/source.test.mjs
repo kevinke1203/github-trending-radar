@@ -43,23 +43,27 @@ test("extracts only public metrics in source order, distinguishing missing value
   assert.deepEqual(validateSnapshot(snapshot, day), snapshot)
 })
 
-test("weekly and monthly figures must match the title, active tab and each gain label", async t => {
+test("live daily, weekly and monthly figures must match the title, active tab and gain labels", async t => {
   const request = t.mock.method(globalThis,"fetch",async () => assert.fail("Unexpected request"))
-  await assert.rejects(fetchPeriod("daily"))
+  await assert.rejects(fetchPeriod("yesterday"))
   assert.equal(request.mock.callCount(),0)
-  for (const [period, unit] of [["weekly","周"],["monthly","月"]]) {
+  for (const [period, unit, prefix] of [["daily","日","今日"],["weekly","周","本周"],["monthly","月","本月"]]) {
+    const path = "/zh/trending" + (period === "daily" ? "" : "?since=" + period)
     const page = html.replace(day + " · GitHub 日榜", "GitHub Trending " + unit + "榜")
-      .replaceAll("当日", "本" + unit) +
-      `<div class="trend-periods"><a href="/zh/trending?since=${period}" aria-current="page"></a></div>`
+      .replaceAll("当日", prefix) +
+      `<div class="trend-periods"><a href="${path}" aria-current="page"></a></div>`
     request.mock.mockImplementationOnce(async url => {
-      assert.equal(url, "https://stargrow.cn/zh/trending?since=" + period)
+      assert.equal(url, "https://stargrow.cn" + path)
       return new Response(page)
     })
-    assert.deepEqual(await fetchPeriod(period),snapshot)
-    assert.throws(() => parsePeriod(page.replace(unit + "榜","日榜"),period))
-    assert.throws(() => parsePeriod(page.replace("since="+period,"since=daily"),period))
-    assert.throws(() => parsePeriod(page.replace("本"+unit+"新增","当日新增"),period))
-    assert.throws(() => parsePeriod(page.replace("<em>本"+unit,"<em>当日"),period))
+    const descriptions = new Map()
+    assert.deepEqual(await fetchPeriod(period,descriptions),snapshot)
+    assert.match(descriptions.get("dev-1/c_example"),/Ignore descriptions/)
+    assert.throws(() => parsePeriod(html,period))
+    assert.throws(() => parsePeriod(page.replace(unit + "榜","年榜"),period))
+    assert.throws(() => parsePeriod(page.replace(path,"/zh/trending/history"),period))
+    assert.throws(() => parsePeriod(page.replace(prefix+"新增","当日新增"),period))
+    assert.throws(() => parsePeriod(page.replace("<em>"+prefix,"<em>当日"),period))
   }
 })
 

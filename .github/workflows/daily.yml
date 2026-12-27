@@ -21,7 +21,7 @@ jobs:
   update:
     if: github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
     runs-on: ubuntu-24.04
-    timeout-minutes: 6
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
         with:
@@ -32,10 +32,12 @@ jobs:
           package-manager-cache: false
       - run: npm ci --ignore-scripts --no-audit --no-fund
       - run: npm test
-      - name: Refresh weekly and monthly charts
+      - name: Refresh daily, weekly and monthly charts
         if: inputs.day == ''
         id: charts
         continue-on-error: true
+        env:
+          RADAR_INSTALL_TRANSLATOR: "1"
         run: node src/periods.mjs
       - name: Update the daily archive
         id: archive
