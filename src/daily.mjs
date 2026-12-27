@@ -18,7 +18,7 @@ async function readData(dir) {
     if (err.code !== "ENOENT") throw err
     return []
   })
-  for (const file of names.filter(name => name !== "metadata.json" && name.endsWith(".json")).sort()) {
+  for (const file of names.filter(name => !["metadata.json", "periods.json"].includes(name) && name.endsWith(".json")).sort()) {
     const day = file.slice(0, -5)
     assertDay(day)
     const snapshot = JSON.parse(await readFile(join(dir, file), "utf8"))
@@ -74,8 +74,7 @@ export async function publish({ dir = root, args = [], load = fetchSnapshot, tod
     files.set(`archive/${issue.day}.md`, digest(issue, { archived: true }))
   }
   files.set("archive/README.md", archive(issues))
-  files.set("README.en.md", digest(issues[0], { en: true }))
-  files.set("README.md", digest(issues[0]))
+  files.set("archive/latest.en.md", digest(issues[0], { en: true, archived: true }))
   const feed = issues.map(({regulars, rising, rows, ...issue}) => ({
     ...issue, rising, regular: regulars[0], sustained: regulars.filter(p => p.streak >= 3).length,
   }))

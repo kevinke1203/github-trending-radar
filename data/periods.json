@@ -1,0 +1,266 @@
+{
+  "weekly": {
+    "date": "2026-12-27",
+    "capturedAt": "2026-12-27T13:34:16.574Z",
+    "projects": [
+      {
+        "rank": 1,
+        "repo": "google/GNM",
+        "language": "Python",
+        "stars": 10384,
+        "gained": 7764
+      },
+      {
+        "rank": 2,
+        "repo": "openhackai/OpenHack",
+        "language": "TypeScript",
+        "stars": 6086,
+        "gained": 3738
+      },
+      {
+        "rank": 3,
+        "repo": "Leonxlnx/cinetic",
+        "language": "TypeScript",
+        "stars": 14068,
+        "gained": 8807
+      },
+      {
+        "rank": 4,
+        "repo": "Thysrael/Horizon",
+        "language": "Python",
+        "stars": 20400,
+        "gained": 2691
+      },
+      {
+        "rank": 5,
+        "repo": "deepseek-ai/3FS",
+        "language": "C++",
+        "stars": 12930,
+        "gained": 2021
+      },
+      {
+        "rank": 6,
+        "repo": "kalil0321/reverse-api-engineer",
+        "language": "Python",
+        "stars": 13558,
+        "gained": 6164
+      },
+      {
+        "rank": 7,
+        "repo": "fastrepl/anarlog",
+        "language": "Rust",
+        "stars": 14795,
+        "gained": 3827
+      },
+      {
+        "rank": 8,
+        "repo": "sickn33/agentic-awesome-skills",
+        "language": "Python",
+        "stars": 55333,
+        "gained": 3392
+      },
+      {
+        "rank": 9,
+        "repo": "HKUDS/Vibe-Trading",
+        "language": "Python",
+        "stars": 44151,
+        "gained": 3586
+      },
+      {
+        "rank": 10,
+        "repo": "mlflow/mlflow",
+        "language": "Python",
+        "stars": 30584,
+        "gained": 1207
+      },
+      {
+        "rank": 11,
+        "repo": "hacksider/Deep-Live-Cam",
+        "language": "Python",
+        "stars": 102566,
+        "gained": 2782
+      },
+      {
+        "rank": 12,
+        "repo": "NVIDIA/garak",
+        "language": "Python",
+        "stars": 13439,
+        "gained": 2811
+      },
+      {
+        "rank": 13,
+        "repo": "immich-app/immich",
+        "language": "TypeScript",
+        "stars": 124400,
+        "gained": 2331
+      },
+      {
+        "rank": 14,
+        "repo": "Ray-lea/Argus",
+        "language": "Rust",
+        "stars": 39455,
+        "gained": 11333
+      },
+      {
+        "rank": 15,
+        "repo": "Jakubantalik/transitions.dev",
+        "language": "HTML",
+        "stars": 8288,
+        "gained": 1165
+      }
+    ]
+  },
+  "monthly": {
+    "date": "2026-12-27",
+    "capturedAt": "2026-12-27T13:34:16.738Z",
+    "projects": [
+      {
+        "rank": 1,
+        "repo": "BaaRai/ARTEX",
+        "language": "Go",
+        "stars": 54486,
+        "gained": 32184
+      },
+      {
+        "rank": 2,
+        "repo": "jesdga95/basalt",
+        "language": "C++",
+        "stars": 10366,
+        "gained": 8035
+      },
+      {
+        "rank": 3,
+        "repo": "langbot-app/LangBot",
+        "language": "Python",
+        "stars": 27390,
+        "gained": 8146
+      },
+      {
+        "rank": 4,
+        "repo": "p-e-w/heretic",
+        "language": "Python",
+        "stars": 50067,
+        "gained": 6959
+      },
+      {
+        "rank": 5,
+        "repo": "stablyai/orca",
+        "language": "TypeScript",
+        "stars": 216317,
+        "gained": 76151
+      },
+      {
+        "rank": 6,
+        "repo": "openai/plugins",
+        "language": "JavaScript",
+        "stars": 13316,
+        "gained": 4980
+      },
+      {
+        "rank": 7,
+        "repo": "VoltAgent/awesome-design-md",
+        "language": null,
+        "stars": 147064,
+        "gained": 17967
+      },
+      {
+        "rank": 8,
+        "repo": "google-gemini/gemini-skills",
+        "language": "Python",
+        "stars": 8369,
+        "gained": 3548
+      },
+      {
+        "rank": 9,
+        "repo": "mksglu/context-mode",
+        "language": "JavaScript",
+        "stars": 44794,
+        "gained": 10371
+      },
+      {
+        "rank": 10,
+        "repo": "MengTo/Skills",
+        "language": "HTML",
+        "stars": 14293,
+        "gained": 5835
+      },
+      {
+        "rank": 11,
+        "repo": "ccch1mneyyy/dsh-Go",
+        "language": "Dart",
+        "stars": 81145,
+        "gained": 48794
+      },
+      {
+        "rank": 12,
+        "repo": "mvanhorn/last30days-skill",
+        "language": "Python",
+        "stars": 88004,
+        "gained": 12685
+      },
+      {
+        "rank": 13,
+        "repo": "thesysdev/openui",
+        "language": "TypeScript",
+        "stars": 27190,
+        "gained": 10996
+      },
+      {
+        "rank": 14,
+        "repo": "wondelai/skills",
+        "language": "Shell",
+        "stars": 4213,
+        "gained": 1270
+      },
+      {
+        "rank": 15,
+        "repo": "cursor/plugins",
+        "language": "TypeScript",
+        "stars": 28027,
+        "gained": 8366
+      },
+      {
+        "rank": 16,
+        "repo": "unslothai/unsloth",
+        "language": "Python",
+        "stars": 85414,
+        "gained": 5253
+      },
+      {
+        "rank": 17,
+        "repo": "shanraisshan/claude-code-best-practice",
+        "language": "HTML",
+        "stars": 76306,
+        "gained": 6823
+      },
+      {
+        "rank": 18,
+        "repo": "jundot/omlx",
+        "language": "Python",
+        "stars": 26395,
+        "gained": 2463
+      },
+      {
+        "rank": 19,
+        "repo": "sickn33/agentic-awesome-skills",
+        "language": "Python",
+        "stars": 55333,
+        "gained": 4962
+      },
+      {
+        "rank": 20,
+        "repo": "Wan-Video/Wan2.2",
+        "language": "Python",
+        "stars": 20976,
+        "gained": 2001
+      },
+      {
+        "rank": 21,
+        "repo": "mrdoob/three.js",
+        "language": "JavaScript",
+        "stars": 122922,
+        "gained": 3514
+      }
+    ]
+  }
+}

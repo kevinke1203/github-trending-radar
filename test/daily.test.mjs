@@ -100,9 +100,9 @@ test("backfilling and replaying do not roll back the homepage or overwrite good 
     return result
   }
   assert.equal((await run([])).day,day)
-  assert.match(await read("README.md"), /1\/1/)
+  assert.match(await read("archive/"+day+".md"), /1\/1/)
   await run([prior])
-  assert.ok((await read("README.md")).startsWith("# 开源雷达 · GitHub 涨星日报 · " + day))
+  assert.ok((await read("archive/latest.en.md")).startsWith("# Trending Radar · GitHub Daily · " + day))
   assert.match(await read("archive/"+day+".md"), /2\/2/)
   assert.match(await read("archive/"+day+".svg"), /<title id="title">GitHub Trending/)
   assert.ok((await read("archive/README.md")).indexOf(day) < (await read("archive/README.md")).indexOf(prior))

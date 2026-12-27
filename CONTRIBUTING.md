@@ -1,16 +1,22 @@
-# 复现日报与纠错
+# 榜单说明与纠错
 
-[中文日报](./README.md) · [English edition](./README.en.md) · [历史归档](./archive/README.md)
+[周榜和月榜](./README.md) · [English](./README.en.md) · [日报归档](./archive/README.md)
+
+## 首页的两张榜
+
+每天从 starGrow 读取 GitHub Trending 的[周榜](https://stargrow.cn/zh/trending?since=weekly)和[月榜](https://stargrow.cn/zh/trending?since=monthly)。分别使用 GitHub 显示的 “stars this week” 和 “stars this month”，不累加日榜，也不自行按周一或每月 1 日划分时间。统计范围限于各自的 Trending 综合榜。
+
+每榜只取新增 Star 大于零的项目，按新增量降序，同分保留原榜顺序，最多展示 10 个。点项目名打开 GitHub，点新增数打开 starGrow 仓库报告。两榜的原始顺序、总数和采集时间见 [periods.json](./data/periods.json)。如任一榜的日期或字段校验失败，首页保留上次成功更新的两张表和日期。
 
 ## 交互版
 
-页面顶部可切换涨星榜、潜力新星榜、持续热门榜和国产开源精选。选择日期可回看该期的四个榜单。把 `#rising`、`#lasting` 或 `#china` 加到交互页地址末尾可以直达对应榜单。
+打开交互页即可对比本周和本月的涨星榜。进入「日报」后可选择日期，切换涨星榜、潜力新星榜、持续热门榜和国产开源精选。把 `#rising`、`#lasting` 或 `#china` 加到交互页地址末尾可以直达对应榜单。
 
 下载仓库并解压，用浏览器打开 [docs/index.html](./docs/index.html)。选择日期可回看往期，「项目库」按仓库去重并显示最近入选的一期。「收藏夹」只保存在当前浏览器。勾选两行的对比按钮，可以先看快照中的用途、许可和涨星情况，再决定是否去 starGrow 查询实时资料。跨期对比会标明不同的采集日期。
 
 若要生成一个可以离线打开的独立文件，重建日报后运行 `npm run export`，将生成的 `radar.html` 保存在本机。网页文件已包含数据、脚本、封面和样式。页面本身不发起外部请求，只有点击外部链接时才打开对应网站。GitHub 上的 Markdown 日报可直接阅读，交互功能在 HTML 版提供。
 
-## 四个榜单怎么算
+## 日报里的四个榜单怎么算
 
 从完整 GitHub Trending 快照选取候选项目，每榜最多十项，允许重复入选不同榜单。没有符合条件的项目时保留空榜，三个专题榜均排除已知归档项目。
 
@@ -42,7 +48,9 @@ npm run sync
 npm run daily -- 2026-12-26
 ```
 
-每天北京时间 08:37 的定时工作流运行第一条命令。它读取北京时间昨天的归档，并尝试补齐已有归档起点之后、最近七个自然日内缺少的快照。昨日数据不可用时不改动既有报告。第二条命令补发指定日期，重建四榜、图表、中英文首页、各期 Markdown、JSON 和交互页数据。首页始终展示最新日期。一天只有一份快照，没有重复累加。
+第一条命令刷新首页的周榜、月榜和昨天的日报，也会尝试补齐归档起点之后最近七天缺少的日报。第二条命令只补发指定日期的日报，重新计算受影响的日榜、图表和归档。需要单独更新首页时运行 `node src/periods.mjs`。
+
+GitHub Actions 每天北京时间 08:37 分别运行首页和日报更新。一个步骤失败时保留对应的旧版，另一个步骤可单独发布。任务会报告失败，便于排查。
 
 [定时工作流](./.github/workflows/daily.yml)在默认分支运行，使用仓库内置的写入权限提交变更，无需配置个人密钥。也可以在 Actions 中手动运行 **Update daily radar**，留空取昨日，或在 `day` 填入已结束的日期。分支规则需要允许工作流提交。定时任务可能延后，详见 [GitHub 的调度说明](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#schedule)。
 
@@ -72,4 +80,6 @@ Open `docs/index.html` after downloading the project. Search, filter, bookmark o
 
 Use Node.js 22.18 or later. Run `npm ci --ignore-scripts`, `npm test` and `npm run build` to rebuild from the checked-in JSON. Run `npm run daily` for yesterday in UTC+8, or pass a completed date with `npm run daily -- YYYY-MM-DD`. Backfills refresh affected seven-day windows without rolling back the homepage.
 
-The daily job runs `npm run sync`, updating all four rankings and checking for gaps in the last seven days. Rising stars have fewer than 10,000 stars and at least 30 daily gains representing at least 1% of their total. Staying power requires three consecutive chart days. China picks use a rolling seven-day window and require project-level evidence of origin and a recognized license. For corrections, include the date, repository, original chart and disputed field. Links to starGrow reports carry fixed referral tags for aggregate page-view counts.
+The homepage uses GitHub Trending’s own weekly and monthly gains. Each chart ranks up to ten repositories by positive gains, breaking ties in their original order. The daily job refreshes both charts at 08:37 UTC+8 and independently updates the daily archive. Run `npm run sync` locally to refresh both. Use `node src/periods.mjs` for the homepage alone.
+
+In the daily archive, rising stars have fewer than 10,000 stars and at least 30 daily gains representing at least 1% of their total. Staying power requires three consecutive chart days. China picks use a rolling seven-day window and require project-level evidence of origin and a recognized license. For corrections, include the date, repository, original chart and disputed field. Links to starGrow reports carry fixed referral tags for aggregate page-view counts.

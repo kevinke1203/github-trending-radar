@@ -1,6 +1,6 @@
 # 开源雷达 · 往期日报
 
-[最新一期](../README.md) · [English](../README.en.md)
+[本周与本月涨星榜](../README.md) · [最新一期](./2026-12-26.md) · [English](./latest.en.md)
 
 ## 2026-12
 

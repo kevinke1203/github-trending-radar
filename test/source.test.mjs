@@ -1,6 +1,6 @@
 import assert from "node:assert/strict"
 import test from "node:test"
-import { fetchSnapshot, parseSnapshot, validateSnapshot } from "../src/source.mjs"
+import { fetchPeriod, fetchSnapshot, parsePeriod, parseSnapshot, validateSnapshot } from "../src/source.mjs"
 
 const day = "2026-07-01"
 const capturedAt = "2026-06-30T16:00:00.000Z"
@@ -41,6 +41,26 @@ const snapshot = {
 test("extracts only public metrics in source order, distinguishing missing values from zero", () => {
   assert.deepEqual(parseSnapshot(html, day), snapshot)
   assert.deepEqual(validateSnapshot(snapshot, day), snapshot)
+})
+
+test("weekly and monthly figures must match the title, active tab and each gain label", async t => {
+  const request = t.mock.method(globalThis,"fetch",async () => assert.fail("Unexpected request"))
+  await assert.rejects(fetchPeriod("daily"))
+  assert.equal(request.mock.callCount(),0)
+  for (const [period, unit] of [["weekly","周"],["monthly","月"]]) {
+    const page = html.replace(day + " · GitHub 日榜", "GitHub Trending " + unit + "榜")
+      .replaceAll("当日", "本" + unit) +
+      `<div class="trend-periods"><a href="/zh/trending?since=${period}" aria-current="page"></a></div>`
+    request.mock.mockImplementationOnce(async url => {
+      assert.equal(url, "https://stargrow.cn/zh/trending?since=" + period)
+      return new Response(page)
+    })
+    assert.deepEqual(await fetchPeriod(period),snapshot)
+    assert.throws(() => parsePeriod(page.replace(unit + "榜","日榜"),period))
+    assert.throws(() => parsePeriod(page.replace("since="+period,"since=daily"),period))
+    assert.throws(() => parsePeriod(page.replace("本"+unit+"新增","当日新增"),period))
+    assert.throws(() => parsePeriod(page.replace("<em>本"+unit,"<em>当日"),period))
+  }
 })
 
 test("rejects broken pages, malformed counts, wrong dates, links and duplicate rows", () => {

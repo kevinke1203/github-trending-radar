@@ -1,16 +1,16 @@
 {
   "name": "github-trending-radar",
   "version": "1.0.0",
-  "description": "Daily star gains and 7-day appearances on GitHub Trending",
+  "description": "Weekly and monthly star gainers on GitHub Trending, updated daily",
   "type": "module",
   "private": true,
   "license": "MIT",
   "engines": { "node": ">=22.18.0" },
   "scripts": {
     "daily": "node src/daily.mjs",
-    "sync": "node src/sync.mjs",
+    "sync": "node src/periods.mjs && node src/sync.mjs",
     "export": "node src/export.mjs",
-    "build": "node src/daily.mjs --offline",
+    "build": "node src/periods.mjs --offline && node src/daily.mjs --offline",
     "test": "node --test"
   },
   "dependencies": {

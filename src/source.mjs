@@ -5,7 +5,7 @@ const github = "https://github.com/"
 const repoPath = /^[a-z\d](?:[a-z\d-]{0,37}[a-z\d])?\/[a-z\d._-]{1,100}$/i
 
 function check(ok, message) {
-  if (!ok) throw new Error(`日榜校验失败，${message}`)
+  if (!ok) throw new Error(`榜单校验失败，${message}`)
 }
 
 // Apply the same checks to newly collected rows and downloaded JSON archives.
@@ -42,11 +42,11 @@ function one(parent, selector) {
   return matches[0]
 }
 
-function count(text, gain = false) {
+function count(text, prefix) {
   if (text === "—") return null
-  if (gain) {
-    check(text.startsWith("当日+"), "缺少当日新增标识")
-    text = text.slice("当日+".length)
+  if (prefix) {
+    check(text.startsWith(prefix + "+"), `缺少${prefix}新增标识`)
+    text = text.slice(prefix.length + 1)
   }
   check(/^(?:0|[1-9]\d*|[1-9]\d{0,2}(?:,\d{3})+)$/.test(text), "星数格式异常")
   return Number(text.replaceAll(",", ""))
@@ -56,8 +56,24 @@ export function parseSnapshot(html, day) {
   assertDay(day)
   const doc = parse(html)
   check(one(doc, "h1").text.trim() === `${day} · GitHub 日榜`, "页面标题与请求日期不符")
+  return parseRows(doc, "当日", day)
+}
+
+const labels = {weekly: "周", monthly: "月"}
+
+export function parsePeriod(html, period) {
+  check(Object.hasOwn(labels, period), "周期无效")
+  const doc = parse(html)
+  const unit = labels[period]
+  check(one(doc, "h1").text.trim() === "GitHub Trending " + unit + "榜", "周期标题不符")
+  check(one(doc, '.trend-periods [aria-current="page"]').getAttribute("href") === "/zh/trending?since=" + period, "所选周期不符")
+  return parseRows(doc, "本" + unit)
+}
+
+function parseRows(doc, prefix, day) {
   const note = one(doc, ".trend-note")
   const capturedAt = one(note, "time").getAttribute("datetime")
+  if (!day) day = beijingDay(Date.parse(capturedAt))
   const total = note.text.trim().match(/^共\s*([1-9]\d*)\s*个项目/)
   const board = one(doc, ".trend-board ol")
   const rows = board.querySelectorAll("li.trend-row")
@@ -76,7 +92,7 @@ export function parseSnapshot(html, day) {
       repo: url.slice(github.length),
       language: language === "—" ? null : language,
       stars: count(one(stats, 'span[title="累计 Star"]').text.trim()),
-      gained: count(one(stats, '.trend-gain[title="当日新增 Star"]').text.trim(), true),
+      gained: count(one(stats, `.trend-gain[title="${prefix}新增 Star"]`).text.trim(), prefix),
     }
   })
   return validateSnapshot({ date: day, capturedAt, projects }, day)
@@ -84,12 +100,21 @@ export function parseSnapshot(html, day) {
 
 export async function fetchSnapshot(day) {
   assertDay(day)
-  const url = `https://stargrow.cn/zh/trending/history/${day}`
+  return parseSnapshot(await readTrending("/history/" + day), day)
+}
+
+export async function fetchPeriod(period) {
+  check(Object.hasOwn(labels, period), "周期无效")
+  return parsePeriod(await readTrending("?since=" + period), period)
+}
+
+async function readTrending(path) {
+  const url = "https://stargrow.cn/zh/trending" + path
   const response = await fetch(url, {
     headers: { Accept: "text/html", "User-Agent": "github-trending-radar" },
     redirect: "error",
     signal: AbortSignal.timeout(20000),
   })
-  if (!response.ok) throw new Error(`无法读取 ${day} 日榜，HTTP ${response.status}`)
-  return parseSnapshot(await response.text(), day)
+  if (!response.ok) throw new Error(`无法读取 ${path} 榜单，HTTP ${response.status}`)
+  return response.text()
 }

@@ -14,6 +14,39 @@ function site(en, label, path, content, query = {}) {
   return link(label, url)
 }
 
+export function home(charts, en = false) {
+  const t = (zh, english) => en ? english : zh
+  const week = t("本周涨星榜", "This week")
+  const month = t("本月涨星榜", "This month")
+  const anchor = title => "#" + title.toLowerCase().replaceAll(" ", "-")
+  const lines = [
+    t("# GitHub 涨星榜", "# GitHub Star Gainers"),
+    [t(`${charts.weekly.date} 更新`, `Updated ${charts.weekly.date}`),
+      link(week, anchor(week)), link(month, anchor(month)),
+      link(t("日报归档", "Daily archive"), "./archive/README.md"),
+      en ? link("中文", "./README.md") : link("English", "./README.en.md"),
+    ].join("　·　"),
+  ]
+  for (const period of ["weekly", "monthly"]) {
+    const weekly = period === "weekly"
+    const gain = weekly ? t("本周新增","Weekly gain") : t("本月新增","Monthly gain")
+    const more = weekly ? t("查看完整周榜 →","Full weekly chart →") : t("查看完整月榜 →","Full monthly chart →")
+    lines.push("## " + (weekly ? week : month), [
+      `| # | ${t("项目","Repository")} | ${gain} | ${t("总 Star","Total stars")} | ${t("语言","Language")} |`,
+      "|---:|:---|---:|---:|:---|",
+      ...charts[period].projects.map((p, i) => {
+        const value = site(en, "+" + number(p.gained), "report/" + p.repo, "report", {utm_term:period})
+        return `| ${i+1} | ${repoLink(p.repo)} | **${value}** | ${number(p.stars)} | ${plain(p.language ?? "—")} |`
+      }),
+    ].join("\n"), site(en, more, "trending", "board", {since:period}))
+  }
+  lines.push(t("按 GitHub Trending 周榜、月榜的新增 Star 排名前 10，每天北京时间 08:37 更新。点新增数看趋势。",
+    "Top 10 by stars gained on GitHub Trending’s weekly and monthly charts. Updated daily at 08:37 UTC+8. Click a gain for its history."),
+    [site(en, t("用 starGrow 对比推广前后数据","Compare launch results on starGrow"), "tools/campaign-compare","tools",{utm_term:"growth-review"}),
+      link(t("数据","Data"), "./data/periods.json"), link(t("统计方法","Methodology"), "./CONTRIBUTING.md")].join("　·　"))
+  return lines.join("\n\n") + "\n"
+}
+
 function status(p,en) {
   if (p.state === "back") return en ? "Returned" : "回榜"
   if (p.state === "new") return en ? "New to chart" : "新上榜"
@@ -90,13 +123,14 @@ export function digest(issue, { en = false, archived = false } = {}) {
     return plain(s.length > 100 ? s.slice(0,99) + "…" : s) || text("查看项目自述","Read the repository overview")
   }
   const nav = [
-    archived ? link("最新一期", "../README.md") : en ? link("中文", "./README.md") : link("English", "./README.en.md"),
+    link(text("本周与本月涨星榜","Weekly & monthly charts"), root + (en ? "README.en.md" : "README.md")),
+    en && link("中文日报", folder + day + ".md"),
     link(text("往期日报","All issues"), folder + "README.md"),
     link(text("搜索、收藏与对比","Search, save & compare"), root + "CONTRIBUTING.md"),
     site(en,text("原榜与项目简介","Original chart"),"trending/history/" + day,"board"),
     site(en,text("今天的榜单","Live chart"),"trending","board"),
     site(en,text("分析我的仓库","Analyze a repository"),"tools/report","tools"),
-  ].join("　·　")
+  ].filter(Boolean).join("　·　")
   const pick = leaders.find(p => p.repo === issue.featured) ?? leaders[0]
   const intro = note ? text(note.zh,note.en) : describe(pick)
   const shortcuts = Object.values(boardNames).map(names => names[Number(en)])
@@ -160,7 +194,7 @@ export function digest(issue, { en = false, archived = false } = {}) {
 }
 
 export function archive(issues) {
-  const lines = ["# 开源雷达 · 往期日报", "", "[最新一期](../README.md) · [English](../README.en.md)"]
+  const lines = ["# 开源雷达 · 往期日报", "", `[本周与本月涨星榜](../README.md) · [最新一期](./${issues[0].day}.md) · [English](./latest.en.md)`]
   let month
   for (const {day, leaders, boards, featured} of issues) {
     if (month !== day.slice(0,7)) {

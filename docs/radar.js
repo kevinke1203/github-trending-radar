@@ -1,5 +1,6 @@
 "use strict"
-const issues = window.radarIssues
+const issues = window.radarIssues || []
+const periods = window.radarPeriods || {}
 const $ = id => document.getElementById(id)
 const esc = value => String(value).replaceAll("&","&amp;").replaceAll("<","&lt;").replaceAll(">","&gt;")
   .replaceAll('"',"&quot;").replaceAll("'","&#39;")
@@ -32,13 +33,17 @@ for (const day of data) for (const p of Object.values(day).flat()) {
   const old=every.get(key(p))
   if(!old || p.day>old.day)every.set(key(p),p)
 }
-let board=Object.hasOwn(names,location.hash.slice(1))?location.hash.slice(1):"gainers"
+const route=location.hash.slice(1)
+let board=Object.hasOwn(names,route)?route:"gainers"
 let saved = new Set()
 try {
   const stored = JSON.parse(localStorage.getItem("radar:saved")||"[]")
   saved = new Set(stored.filter(s=>every.has(s)))
 } catch {}
-let index = 0, page = "daily", en = false, filter = "all", messageTimer
+let page = "periods"
+if(issues.length && ["daily","archive","saved"].includes(route))page=route
+if(issues.length && Object.hasOwn(names,route))page="daily"
+let index = 0, en = false, filter = "all", messageTimer
 const selection = new Map()
 const t = (cn,english) => en ? english : cn
 const describe = p => esc((en ? p.guide.en : p.guide.zh) || t("查看仓库自述","See the repository overview"))
@@ -55,11 +60,13 @@ const current = () => issues[index]
 
 function navigation() {
   document.documentElement.lang = en ? "en" : "zh-CN"
-  document.title = t("开源雷达","Trending Radar")+" · "+current().day
+  document.title = t("开源雷达","Trending Radar")+" · "+(page==="periods"?t("本周与本月涨星榜","Weekly and monthly star gains"):current().day)
   $("wordmark").textContent = t("开源雷达","Trending Radar")
-  const labels = {daily:t("每日精选","Daily"),archive:t("项目库","Library"),saved:t("收藏夹","Saved")}
+  const labels = {periods:t("涨星榜","Rankings")}
+  if(issues.length)Object.assign(labels,{daily:t("日报","Daily"),archive:t("项目库","Library"),saved:t("收藏夹","Saved")})
   $("navigation").innerHTML = Object.keys(labels).map(id =>
-    `<button data-page="${id}" aria-current="${page===id}">${icon(id)}${labels[id]}${id==="saved"&&saved.size?" · "+saved.size:""}</button>`).join("")
+    `<button data-page="${id}" aria-current="${page===id}">${icon(id==="periods"?"trend":id)}${labels[id]}${id==="saved"&&saved.size?" · "+saved.size:""}</button>`).join("")
+  document.querySelector(".date").hidden=page==="periods"
   $("cal").innerHTML = icon("cal")
   $("dates").innerHTML = issues.map((i,n)=>`<option value="${n}" ${n===index?"selected":""}>${i.day}</option>`).join("")
   $("dates").setAttribute("aria-label",t("选择日报日期","Choose issue date"))
@@ -67,6 +74,42 @@ function navigation() {
   $("boards").setAttribute("aria-label",t("切换榜单","Select ranking"))
   $("boards").innerHTML = page!=="daily" ? "" : Object.entries(names).map(([id,label],pos)=>
     `<button data-board="${id}" aria-pressed="${board===id}">${icon(["star","spark","pulse","archive"][pos],18)}<span>${t(...label)}</span><b>${data[index][id].length}</b></button>`).join("")
+}
+
+function periodTable(period) {
+  const weekly=period==="weekly"
+  const title=weekly?t("本周涨星榜","This week"):t("本月涨星榜","This month")
+  const snapshot=periods[period]
+  const projects=snapshot?.projects?.slice(0,10) ?? []
+  const maximum=projects[0]?.gained || 1
+  const link=ext(site("trending","board",{since:period}),t(weekly?"完整周榜":"完整月榜","Full chart")+icon("external",14))
+  const rows=projects.map((p,i)=>{
+    const [owner,repo]=p.repo.split("/")
+    const name=ext(gh(p),`<span>${esc(owner)}/</span><wbr>${esc(repo)}`,"repo-link")
+    const stats=site("report/"+p.repo,"report",{utm_term:period})
+    const label=esc(p.repo+" "+gain(p)+t(" Star，查看增长趋势"," stars, view growth trend"))
+    return `<tr><td>${i+1}</td><th scope="row">${name}</th>
+      <td><a href="${stats}" class="period-gain" aria-label="${label}" title="${label}" target="_blank" rel="noopener noreferrer"
+        style="--share:${(100*p.gained/maximum).toFixed(2)}%">${gain(p)}</a></td>
+      <td>${count(p.stars)}</td></tr>`
+  }).join("")
+  return `<section class="period-card" id="${period}">
+    <div class="period-head"><h2 id="${period}-title">${title}${rows?`<small>TOP ${projects.length}</small>`:""}</h2>${link}</div>
+    ${rows?`<table aria-labelledby="${period}-title">
+      <thead><tr><th scope="col">#</th><th scope="col">${t("仓库","Repository")}</th><th scope="col">${t("新增 Star","Gained")}</th><th scope="col">${t("总 Star","Total")}</th></tr></thead>
+      <tbody>${rows}</tbody></table>
+      <p>${t("更新于","Updated")} <time>${esc(snapshot.date)}</time></p>`
+      :`<p class="empty">${t("暂时没有数据，请查看完整榜单。","No snapshot yet. Open the full chart for live data.")}</p>`}
+  </section>`
+}
+
+function rankings() {
+  $("periods").innerHTML=`<div class="period-intro"><h1>GitHub Trending</h1>
+    <span>${t("按新增 Star 排序，点击新增数查看趋势","Ranked by stars gained. Select a gain to view its trend.")}</span></div>
+    <div class="period-grid">${periodTable("weekly")}${periodTable("monthly")}</div>`
+  document.querySelector("footer").innerHTML=`<span>Trending Radar · starGrow</span>
+    ${ext(site("tools/report","tools"),t("分析我的仓库","Analyze a repository")+icon("external",15))}
+    ${ext(site("tools/campaign-compare","tools",{utm_term:"growth-review"}),t("对比推广前后数据","Compare launch metrics")+icon("external",15))}`
 }
 
 function cover() {
@@ -211,6 +254,14 @@ function render(reset=false) {
   const previous=reset?"":$("languages").value
   navigation()
   cover()
+  $("reader").hidden=page==="periods"
+  $("periods").hidden=page!=="periods"
+  if(page==="periods") {
+    $("selection").hidden=true
+    rankings()
+    return
+  }
+  $("periods").replaceChildren()
   $("criteria").textContent=criteria()
   $("heading").innerHTML=(page==="daily"?t(...names[board])+(source().length?" <small>TOP "+source().length+"</small>":""):
     page==="archive"?t("全部项目","All projects"):t("我的收藏","Saved projects"))
@@ -237,6 +288,7 @@ function render(reset=false) {
 
 function go(target) {
   page=target
+  try{history.replaceState(null,"","#"+(page==="daily"?board:page))}catch{}
   render(true)
   window.scrollTo(0,0)
 }
@@ -254,8 +306,8 @@ document.addEventListener("click",event=>{
   const el=event.target.closest("button,[data-page]")
   if(!el)return
   const d=el.dataset
-  if (d.page) {event.preventDefault();if(d.page==="daily"){board="gainers";try{history.replaceState(null,"","#gainers")}catch{}}go(d.page)}
-  if(d.board){board=d.board;render(true);try{history.replaceState(null,"","#"+board)}catch{}}
+  if (d.page) {event.preventDefault();if(d.page==="daily")board="gainers";go(d.page)}
+  if(d.board){board=d.board;go("daily")}
   if (d.issue) {index=issues.findIndex(i=>i.day===d.issue);board=every.get(el.closest(".row").dataset.row).board;go("daily")}
   if (d.filter) {filter=d.filter;rows()}
   if ("reset" in d) go(page==="saved"&&!saved.size?"archive":page)

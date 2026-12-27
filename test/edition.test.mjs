@@ -112,7 +112,7 @@ test("offline replay reuses metadata, escaping public descriptions in Markdown a
   assert.doesNotMatch(feed, /</)
   const [entry] = JSON.parse(feed.replace(/^window\.radarIssues\s*=\s*/, "").trim().replace(/;$/, ""))
   assert.match(entry.leaders[0].guide.zh, /^Widget/)
-  for (const path of ["README.md", "README.en.md", "archive/" + day + ".md"]) {
+  for (const path of ["archive/latest.en.md", "archive/" + day + ".md"]) {
     const md = await read(path)
     assert.match(md, /Widget/)
     assert.match(md, /2024-02-29/)

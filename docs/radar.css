@@ -6,6 +6,46 @@ button,select,input{font:inherit;color:inherit}button,select{background:none;bor
 svg{flex-shrink:0;vertical-align:middle}
 :focus-visible{outline:3px solid #ec762f;outline-offset:3px}
 .frame{width:min(1120px,92%);margin:auto}
+.date[hidden]{display:none}
+.period-intro,.period-head{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.period-intro{margin:26px 0 18px;color:#52665d;font-size:14px}
+.period-intro h1{font-size:26px;line-height:1.25;letter-spacing:-.75px;margin:0}
+.period-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;align-items:start}
+.period-card{--accent:var(--green);--tint:#edf6f0;--bar:#39a27b;border:1px solid var(--line);border-radius:13px;background:#fff;overflow:hidden}
+#monthly{--accent:#a44213;--tint:#fcf2e8;--bar:#e9874d}
+.period-head{padding:16px 18px}.period-head h2{font-size:22px}.period-head small{color:var(--accent);margin-left:8px;letter-spacing:.6px}
+.period-head a{font-size:13px;color:var(--accent);font-weight:600}
+.period-card table{width:100%;table-layout:fixed;border-collapse:collapse;font-size:14px}
+.period-card th,.period-card td{padding:9px 6px;line-height:1.35}
+.period-card thead th{background:var(--tint);font-size:13px;font-weight:500;color:#43554c}
+.period-card tr>:first-child{width:40px;text-align:center}
+.period-card tr>:nth-child(3){text-align:right;width:96px}
+.period-card tr>:last-child{width:92px;text-align:right;padding-right:18px}
+.period-card td{color:#576860;font:13px var(--mono);white-space:nowrap}
+.period-card tbody tr:nth-child(-n+3) td:first-child{color:var(--accent);font-weight:700}
+.period-card tbody tr:hover{background:var(--tint)}
+.repo-link{font-weight:650}.repo-link span{color:#5c7068;font-weight:400}
+.period-gain{color:var(--accent);font:700 15px/1.4 var(--mono);display:block}
+.period-gain:after{content:"";display:block;margin:2px 0 0 auto;width:var(--share);height:3px;border-radius:4px;background:var(--bar)}
+.period-card p:not(.empty){color:var(--muted);font-size:12px;text-align:right;padding:9px 18px}
+#periods:not([hidden])~footer{justify-content:flex-end;margin-bottom:15px}
+#periods:not([hidden])~footer span{margin-right:auto}
+@media(max-width:960px){
+  .period-grid{grid-template-columns:minmax(0,1fr);gap:18px}
+  .period-gain{margin-left:auto;max-width:92px}
+}
+@media(max-width:500px){
+  .period-intro{margin:18px 0 14px;font-size:13px}.period-intro h1{font-size:22px}
+  .period-head{padding:13px 10px}.period-head h2{font-size:19px}.period-head a{font-size:12px}
+  .period-head h2 small{font-size:11px;margin-left:5px}
+  .period-card th,.period-card td{padding:9px 3px;font-size:12px}
+  .period-card tbody th{font-size:13px}.period-card thead th{font-size:12px}
+  .period-card tr>:first-child{width:28px}
+  .period-card tr>:nth-child(3){width:74px}.period-card tr>:last-child{width:74px;padding-right:9px}
+  .period-gain{font-size:13px}
+  #periods:not([hidden])~footer{justify-content:space-between;gap:10px;font-size:13px}
+  #periods:not([hidden])~footer span{width:100%}
+}
 #boards:not(:empty){display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin:20px 0 0;gap:8px;padding:5px;border:1px solid var(--line);border-radius:12px;background:#f2f4ed}
 #boards button{display:flex;align-items:center;justify-content:center;gap:9px;font-size:15px;font-weight:600;padding:11px 6px;border-radius:8px}
 #boards button b{font:600 12px var(--mono);padding:3px 6px;background:#162d270d;border-radius:6px}
@@ -101,4 +141,5 @@ dialog{width:min(90vw,750px);border:1px solid var(--line);background:var(--paper
   .cell-actions{grid-column:3;grid-row:2/4;align-self:center;gap:3px}.cell-actions a{font-size:13px}.row details{padding-left:33px}.row summary{margin-top:0;font-size:12px}.more{padding-right:5px}.day{padding:4px 6px}
   #selection{width:92%;gap:12px;padding:12px 14px}#selection span{flex:1;font-size:13px}#selection .btn{font-size:13px;padding:5px 9px}dialog{padding:16px}dialog table{font-size:12px}th,td{padding:9px 4px}#end,footer{font-size:13px}
 }
-@media(max-width:400px){.date svg,nav svg{display:none}.cell-actions{gap:1px}.cell-actions svg{width:16px}#tabs button{padding:5px 7px}.brand b{font-size:17px}.date select{font-size:12px}nav{gap:20px}}
+@media(max-width:900px){nav svg{display:none}nav{gap:16px;justify-content:space-between}nav button{white-space:nowrap}}
+@media(max-width:400px){.date svg{display:none}.cell-actions{gap:1px}.cell-actions svg{width:16px}#tabs button{padding:5px 7px}.brand b{font-size:17px}.date select{font-size:12px}nav{gap:8px}nav button{font-size:13px}}

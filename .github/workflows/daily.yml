@@ -32,7 +32,14 @@ jobs:
           package-manager-cache: false
       - run: npm ci --ignore-scripts --no-audit --no-fund
       - run: npm test
-      - name: Update all four rankings
+      - name: Refresh weekly and monthly charts
+        if: inputs.day == ''
+        id: charts
+        continue-on-error: true
+        run: node src/periods.mjs
+      - name: Update the daily archive
+        id: archive
+        continue-on-error: true
         env:
           DAY: ${{ inputs.day }}
           GH_TOKEN: ${{ github.token }}
@@ -41,16 +48,26 @@ jobs:
             [[ "$DAY" =~ ^[0-9]{4}-[0-9]{2}-[0-9]{2}$ ]] || exit 1
             node src/daily.mjs "$DAY"
           else
-            npm run sync
+            node src/sync.mjs
           fi
       - name: Publish only changed reports
         env:
           GH_TOKEN: ${{ github.token }}
+          CHARTS: ${{ steps.charts.outcome }}
+          ARCHIVE: ${{ steps.archive.outcome }}
         run: |
-          git add -- README.md README.en.md archive data docs/issues.js
+          if [[ "$CHARTS" == success ]]; then
+            git add -- README.md README.en.md data/periods.json docs/periods.js
+          fi
+          if [[ "$ARCHIVE" == success ]]; then
+            git add -- archive 'data/????-??-??.json' data/metadata.json docs/issues.js
+          fi
           if git diff --cached --quiet; then exit 0; fi
           git diff --cached --check
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git commit -m "Update daily radar $(date -u +%F)"
           git -c credential.helper= -c 'credential.helper=!gh auth git-credential' push origin "HEAD:$GITHUB_REF"
+      - name: Report missed updates
+        if: steps.charts.outcome == 'failure' || steps.archive.outcome == 'failure'
+        run: exit 1

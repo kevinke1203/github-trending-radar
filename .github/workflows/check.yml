@@ -18,9 +18,9 @@ jobs:
           package-manager-cache: false
       - run: npm ci --ignore-scripts --no-audit --no-fund
       - run: npm test
-      - run: node --check docs/radar.js && npm run export
       - name: Verify reproducible reports
         run: |
           npm run build
-          git diff --exit-code -- README.md README.en.md archive docs/issues.js
-          test -z "$(git ls-files --others --exclude-standard -- archive)"
+          git diff --exit-code -- README.md README.en.md archive docs/issues.js docs/periods.js
+          test -z "$(git ls-files --others --exclude-standard -- archive docs)"
+      - run: node --check docs/radar.js && npm run export
