@@ -1,0 +1,19 @@
+{
+  "name": "github-trending-radar",
+  "version": "1.0.0",
+  "description": "Daily star gains and 7-day appearances on GitHub Trending",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "engines": { "node": ">=22.18.0" },
+  "scripts": {
+    "daily": "node src/daily.mjs",
+    "sync": "node src/sync.mjs",
+    "export": "node src/export.mjs",
+    "build": "node src/daily.mjs --offline",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "node-html-parser": "9.0.22"
+  }
+}

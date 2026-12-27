@@ -1,0 +1,104 @@
+{
+  "date": "2026-12-25",
+  "capturedAt": "2026-12-25T15:59:52.262Z",
+  "projects": [
+    {
+      "rank": 1,
+      "repo": "ccch1mneyyy/dsh-Go",
+      "language": "Dart",
+      "stars": 77038,
+      "gained": 2386
+    },
+    {
+      "rank": 2,
+      "repo": "google-gemini/demolab",
+      "language": "JavaScript",
+      "stars": 9944,
+      "gained": 882
+    },
+    {
+      "rank": 3,
+      "repo": "alibaba/open-code-review",
+      "language": "Go",
+      "stars": 61144,
+      "gained": 455
+    },
+    {
+      "rank": 4,
+      "repo": "mlflow/mlflow",
+      "language": "Python",
+      "stars": 30190,
+      "gained": 95
+    },
+    {
+      "rank": 5,
+      "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "language": "Python",
+      "stars": 171329,
+      "gained": 1963
+    },
+    {
+      "rank": 6,
+      "repo": "kalil0321/reverse-api-engineer",
+      "language": "Python",
+      "stars": 11037,
+      "gained": 1522
+    },
+    {
+      "rank": 7,
+      "repo": "Gamer92000/echo-dot-assist",
+      "language": "C",
+      "stars": 3599,
+      "gained": 293
+    },
+    {
+      "rank": 8,
+      "repo": "ccch1mneyyy/dsh-TUI",
+      "language": "TypeScript",
+      "stars": 9572,
+      "gained": 55
+    },
+    {
+      "rank": 9,
+      "repo": "pydantic/monty",
+      "language": "Rust",
+      "stars": 10095,
+      "gained": 281
+    },
+    {
+      "rank": 10,
+      "repo": "armanlife/arman-vpn-client",
+      "language": "Go",
+      "stars": 2288,
+      "gained": 396
+    },
+    {
+      "rank": 11,
+      "repo": "thesysdev/openui",
+      "language": "TypeScript",
+      "stars": 25657,
+      "gained": 301
+    },
+    {
+      "rank": 12,
+      "repo": "BerriAI/litellm",
+      "language": "Python",
+      "stars": 65972,
+      "gained": 267
+    },
+    {
+      "rank": 13,
+      "repo": "0x0funky/agent-sprite-forge",
+      "language": "Python",
+      "stars": 7272,
+      "gained": 127
+    },
+    {
+      "rank": 14,
+      "repo": "pingdotgg/t3code",
+      "language": "TypeScript",
+      "stars": 111832,
+      "gained": 1283
+    }
+  ]
+}

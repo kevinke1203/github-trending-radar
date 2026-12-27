@@ -1,0 +1,56 @@
+name: Update daily radar
+
+on:
+  schedule:
+    - cron: "37 0 * * *" # 08:37 in Beijing
+  workflow_dispatch:
+    inputs:
+      day:
+        description: "Optional completed date in UTC+8 (YYYY-MM-DD). Defaults to yesterday."
+        required: false
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-radar
+  cancel-in-progress: false
+
+jobs:
+  update:
+    if: github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
+    runs-on: ubuntu-24.04
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6.5.0
+        with:
+          node-version: "22"
+          package-manager-cache: false
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+      - run: npm test
+      - name: Update all four rankings
+        env:
+          DAY: ${{ inputs.day }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [[ -n "$DAY" ]]; then
+            [[ "$DAY" =~ ^[0-9]{4}-[0-9]{2}-[0-9]{2}$ ]] || exit 1
+            node src/daily.mjs "$DAY"
+          else
+            npm run sync
+          fi
+      - name: Publish only changed reports
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add -- README.md README.en.md archive data docs/issues.js
+          if git diff --cached --quiet; then exit 0; fi
+          git diff --cached --check
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Update daily radar $(date -u +%F)"
+          git -c credential.helper= -c 'credential.helper=!gh auth git-credential' push origin "HEAD:$GITHUB_REF"

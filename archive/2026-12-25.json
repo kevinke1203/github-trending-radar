@@ -1,0 +1,239 @@
+{
+  "day": "2026-12-25",
+  "capturedAt": "2026-12-25T15:59:52.262Z",
+  "boards": {
+    "gainers": [
+      {
+        "position": 1,
+        "repo": "ccch1mneyyy/dsh-Go",
+        "date": "2026-12-25",
+        "rank": 1,
+        "stars": 77038,
+        "gained": 2386,
+        "streak": 1,
+        "net": null,
+        "license": "AGPL-3.0"
+      },
+      {
+        "position": 2,
+        "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+        "date": "2026-12-25",
+        "rank": 5,
+        "stars": 171329,
+        "gained": 1963,
+        "streak": 3,
+        "net": 3194,
+        "license": "MIT"
+      },
+      {
+        "position": 3,
+        "repo": "kalil0321/reverse-api-engineer",
+        "date": "2026-12-25",
+        "rank": 6,
+        "stars": 11037,
+        "gained": 1522,
+        "streak": 2,
+        "net": 1510,
+        "license": "MIT"
+      },
+      {
+        "position": 4,
+        "repo": "pingdotgg/t3code",
+        "date": "2026-12-25",
+        "rank": 14,
+        "stars": 111832,
+        "gained": 1283,
+        "streak": 2,
+        "net": 1277,
+        "license": "MIT"
+      },
+      {
+        "position": 5,
+        "repo": "google-gemini/demolab",
+        "date": "2026-12-25",
+        "rank": 2,
+        "stars": 9944,
+        "gained": 882,
+        "streak": 2,
+        "net": 825,
+        "license": "Apache-2.0"
+      },
+      {
+        "position": 6,
+        "repo": "alibaba/open-code-review",
+        "date": "2026-12-25",
+        "rank": 3,
+        "stars": 61144,
+        "gained": 455,
+        "streak": 3,
+        "net": 889,
+        "license": "Apache-2.0"
+      },
+      {
+        "position": 7,
+        "repo": "armanlife/arman-vpn-client",
+        "date": "2026-12-25",
+        "rank": 10,
+        "stars": 2288,
+        "gained": 396,
+        "streak": 1,
+        "net": null,
+        "license": "GPL-3.0"
+      },
+      {
+        "position": 8,
+        "repo": "thesysdev/openui",
+        "date": "2026-12-25",
+        "rank": 11,
+        "stars": 25657,
+        "gained": 301,
+        "streak": 1,
+        "net": null,
+        "license": "MIT"
+      },
+      {
+        "position": 9,
+        "repo": "Gamer92000/echo-dot-assist",
+        "date": "2026-12-25",
+        "rank": 7,
+        "stars": 3599,
+        "gained": 293,
+        "streak": 1,
+        "net": null,
+        "license": "MIT"
+      },
+      {
+        "position": 10,
+        "repo": "pydantic/monty",
+        "date": "2026-12-25",
+        "rank": 9,
+        "stars": 10095,
+        "gained": 281,
+        "streak": 2,
+        "net": 314,
+        "license": "MIT"
+      }
+    ],
+    "rising": [
+      {
+        "position": 1,
+        "repo": "armanlife/arman-vpn-client",
+        "date": "2026-12-25",
+        "rank": 10,
+        "stars": 2288,
+        "gained": 396,
+        "share": "17.31%",
+        "streak": 1,
+        "net": null,
+        "license": "GPL-3.0"
+      },
+      {
+        "position": 2,
+        "repo": "google-gemini/demolab",
+        "date": "2026-12-25",
+        "rank": 2,
+        "stars": 9944,
+        "gained": 882,
+        "share": "8.87%",
+        "streak": 2,
+        "net": 825,
+        "license": "Apache-2.0"
+      },
+      {
+        "position": 3,
+        "repo": "Gamer92000/echo-dot-assist",
+        "date": "2026-12-25",
+        "rank": 7,
+        "stars": 3599,
+        "gained": 293,
+        "share": "8.14%",
+        "streak": 1,
+        "net": null,
+        "license": "MIT"
+      },
+      {
+        "position": 4,
+        "repo": "0x0funky/agent-sprite-forge",
+        "date": "2026-12-25",
+        "rank": 13,
+        "stars": 7272,
+        "gained": 127,
+        "share": "1.75%",
+        "streak": 1,
+        "net": null,
+        "license": "MIT"
+      }
+    ],
+    "lasting": [
+      {
+        "position": 1,
+        "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+        "date": "2026-12-25",
+        "rank": 5,
+        "stars": 171329,
+        "gained": 1963,
+        "streak": 3,
+        "net": 3194,
+        "license": "MIT"
+      },
+      {
+        "position": 2,
+        "repo": "alibaba/open-code-review",
+        "date": "2026-12-25",
+        "rank": 3,
+        "stars": 61144,
+        "gained": 455,
+        "streak": 3,
+        "net": 889,
+        "license": "Apache-2.0"
+      }
+    ],
+    "china": [
+      {
+        "position": 1,
+        "repo": "alibaba/open-code-review",
+        "date": "2026-12-25",
+        "rank": 3,
+        "stars": 61144,
+        "gained": 455,
+        "streak": 3,
+        "net": 889,
+        "origin": {
+          "name": "阿里巴巴 Alibaba",
+          "url": "https://github.com/alibaba/open-code-review#readme"
+        },
+        "license": "Apache-2.0"
+      },
+      {
+        "position": 2,
+        "repo": "HKUDS/Vibe-Trading",
+        "date": "2026-12-23",
+        "rank": 6,
+        "stars": 42927,
+        "gained": 744,
+        "streak": 1,
+        "net": null,
+        "origin": {
+          "name": "香港大学 HKUDS",
+          "url": "https://github.com/HKUDS/Vibe-Trading/blob/main/pyproject.toml#L8-L10"
+        },
+        "license": "MIT"
+      },
+      {
+        "position": 3,
+        "repo": "deepseek-ai/3FS",
+        "date": "2026-12-23",
+        "rank": 3,
+        "stars": 12435,
+        "gained": 494,
+        "streak": 1,
+        "net": null,
+        "origin": {
+          "name": "深度求索 DeepSeek",
+          "url": "https://github.com/deepseek-ai/3FS/blob/main/LICENSE"
+        },
+        "license": "MIT"
+      }
+    ]
+  }
+}

@@ -1,0 +1,132 @@
+{
+  "date": "2026-12-24",
+  "capturedAt": "2026-12-24T15:44:29.120Z",
+  "projects": [
+    {
+      "rank": 1,
+      "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "language": "Python",
+      "stars": 169463,
+      "gained": 1267
+    },
+    {
+      "rank": 2,
+      "repo": "google-gemini/demolab",
+      "language": "JavaScript",
+      "stars": 9119,
+      "gained": 550
+    },
+    {
+      "rank": 3,
+      "repo": "google/skills",
+      "language": "Python",
+      "stars": 27287,
+      "gained": 265
+    },
+    {
+      "rank": 4,
+      "repo": "NVIDIA/NOCA",
+      "language": "Python",
+      "stars": 11922,
+      "gained": 1654
+    },
+    {
+      "rank": 5,
+      "repo": "earendil-works/pi",
+      "language": "TypeScript",
+      "stars": 129251,
+      "gained": 424
+    },
+    {
+      "rank": 6,
+      "repo": "stablyai/orca",
+      "language": "TypeScript",
+      "stars": 210171,
+      "gained": 3007
+    },
+    {
+      "rank": 7,
+      "repo": "kalil0321/reverse-api-engineer",
+      "language": "Python",
+      "stars": 9527,
+      "gained": 851
+    },
+    {
+      "rank": 8,
+      "repo": "f/prompts.chat",
+      "language": "MDX",
+      "stars": 180867,
+      "gained": 146
+    },
+    {
+      "rank": 9,
+      "repo": "hacksider/Deep-Live-Cam",
+      "language": "Python",
+      "stars": 101680,
+      "gained": 447
+    },
+    {
+      "rank": 10,
+      "repo": "alibaba/open-code-review",
+      "language": "Go",
+      "stars": 60691,
+      "gained": 440
+    },
+    {
+      "rank": 11,
+      "repo": "BerriAI/litellm",
+      "language": "Python",
+      "stars": 65712,
+      "gained": 80
+    },
+    {
+      "rank": 12,
+      "repo": "fastrepl/anarlog",
+      "language": "Rust",
+      "stars": 13992,
+      "gained": 378
+    },
+    {
+      "rank": 13,
+      "repo": "anthropics/skills",
+      "language": "Python",
+      "stars": 211635,
+      "gained": 417
+    },
+    {
+      "rank": 14,
+      "repo": "pingdotgg/t3code",
+      "language": "TypeScript",
+      "stars": 110555,
+      "gained": 1050
+    },
+    {
+      "rank": 15,
+      "repo": "anthropics/sandbox-runtime",
+      "language": "TypeScript",
+      "stars": 8216,
+      "gained": 429
+    },
+    {
+      "rank": 16,
+      "repo": "pydantic/monty",
+      "language": "Rust",
+      "stars": 9781,
+      "gained": 124
+    },
+    {
+      "rank": 17,
+      "repo": "Thysrael/Horizon",
+      "language": "Python",
+      "stars": 16674,
+      "gained": 360
+    },
+    {
+      "rank": 18,
+      "repo": "x119/OpenIHU",
+      "language": "Python",
+      "stars": 194,
+      "gained": 37
+    }
+  ]
+}

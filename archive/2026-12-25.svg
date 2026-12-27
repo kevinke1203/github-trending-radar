@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="928" height="387" viewBox="0 0 928 387" role="img" aria-labelledby="title desc">
+<title id="title">GitHub Trending · 2026-12-25</title>
+<desc id="desc">Top daily star gainers and their ranks over seven days. A dot means absent. A dashed box means missing data.</desc>
+<rect width="928" height="387" rx="16" fill="#103d34"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<g transform="translate(40 34)" fill="none" stroke="#94f2cb"><circle r="15" opacity=".55"/><circle r="8" opacity=".8"/><path stroke-width="3" d="M0 0L12 -12"/><circle cx="-9" cy="6" r="3" fill="#94f2cb"/></g>
+<text x="70" y="42" font-size="24" text-anchor="start" font-weight="700" fill="#f5f9ff">Trending Radar</text>
+<text x="900" y="41" font-size="19" text-anchor="end" font-weight="700" fill="#ffbf7a">2026-12-25</text>
+<path d="M28 64H900" stroke="#31425d"/>
+<text x="28" y="92" font-size="14" text-anchor="start" font-weight="700" fill="#adc0da">REPOSITORY</text>
+<text x="452" y="92" font-size="14" text-anchor="middle" font-weight="600" fill="#adc0da">12/19</text>
+<text x="504" y="92" font-size="14" text-anchor="middle" font-weight="600" fill="#adc0da">12/20</text>
+<text x="556" y="92" font-size="14" text-anchor="middle" font-weight="600" fill="#adc0da">12/21</text>
+<text x="608" y="92" font-size="14" text-anchor="middle" font-weight="600" fill="#adc0da">12/22</text>
+<text x="660" y="92" font-size="14" text-anchor="middle" font-weight="600" fill="#adc0da">12/23</text>
+<text x="712" y="92" font-size="14" text-anchor="middle" font-weight="600" fill="#adc0da">12/24</text>
+<text x="764" y="92" font-size="14" text-anchor="middle" font-weight="600" fill="#ffbf7a">12/25</text>
+<text x="900" y="92" font-size="14" text-anchor="end" font-weight="700" fill="#adc0da">STARS / DAY</text>
+<text x="28" y="128" font-size="16" text-anchor="start" font-weight="500" fill="#8fa8c8">01</text>
+<g font-family="Consolas, Menlo, monospace">
+<text x="67" y="117" font-size="13" text-anchor="start" font-weight="500" fill="#adc0da">ccch1mneyyy</text>
+<text x="67" y="136" font-size="17" text-anchor="start" font-weight="700" fill="#f5f9ff">dsh-Go</text>
+</g>
+<rect x="430" y="107" width="44" height="30" rx="6" fill="none" stroke="#455369" stroke-dasharray="3 4"/>
+<rect x="482" y="107" width="44" height="30" rx="6" fill="none" stroke="#455369" stroke-dasharray="3 4"/>
+<rect x="534" y="107" width="44" height="30" rx="6" fill="none" stroke="#455369" stroke-dasharray="3 4"/>
+<rect x="586" y="107" width="44" height="30" rx="6" fill="none" stroke="#455369" stroke-dasharray="3 4"/>
+<rect x="638" y="107" width="44" height="30" rx="6" fill="#1d5145"/><circle cx="660" cy="122" r="2.5" fill="#aed5c8"/>
+<rect x="690" y="107" width="44" height="30" rx="6" fill="#1d5145"/><circle cx="712" cy="122" r="2.5" fill="#aed5c8"/>
+<rect x="742" y="107" width="44" height="30" rx="6" fill="#ffbf7a"/><text x="764" y="128" font-size="17" text-anchor="middle" font-weight="700" fill="#103d34">1</text>
+<text x="900" y="129" font-size="20" text-anchor="end" font-weight="700" fill="#ffbf7a">+2,386</text>
+<text x="28" y="176" font-size="16" text-anchor="start" font-weight="500" fill="#8fa8c8">02</text>
+<g font-family="Consolas, Menlo, monospace">
+<text x="67" y="165" font-size="13" text-anchor="start" font-weight="500" fill="#adc0da">nextlevelbuilder</text>
+<text x="67" y="184" font-size="17" text-anchor="start" font-weight="700" fill="#f5f9ff">ui-ux-pro-max-skill</text>
+</g>
+<rect x="430" y="155" width="44" height="30" rx="6" fill="none" stroke="#455369" stroke-dasharray="3 4"/>
+<rect x="482" y="155" width="44" height="30" rx="6" fill="none" stroke="#455369" stroke-dasharray="3 4"/>
+<rect x="534" y="155" width="44" height="30" rx="6" fill="none" stroke="#455369" stroke-dasharray="3 4"/>
+<rect x="586" y="155" width="44" height="30" rx="6" fill="none" stroke="#455369" stroke-dasharray="3 4"/>
+<rect x="638" y="155" width="44" height="30" rx="6" fill="#366e64"/><text x="660" y="176" font-size="17" text-anchor="middle" font-weight="700" fill="#f5f9ff">14</text>
+<rect x="690" y="155" width="44" height="30" rx="6" fill="#ffbf7a"/><text x="712" y="176" font-size="17" text-anchor="middle" font-weight="700" fill="#103d34">1</text>
+<rect x="742" y="155" width="44" height="30" rx="6" fill="#9dd8bd"/><text x="764" y="176" font-size="17" text-anchor="middle" font-weight="700" fill="#103d34">5</text>
+<text x="900" y="177" font-size="20" text-anchor="end" font-weight="700" fill="#ffbf7a">+1,963</text>
+<text x="28" y="224" font-size="16" text-anchor="start" font-weight="500" fill="#8fa8c8">03</text>
+<g font-family="Consolas, Menlo, monospace">
+<text x="67" y="213" font-size="13" text-anchor="start" font-weight="500" fill="#adc0da">kalil0321</text>
+<text x="67" y="232" font-size="17" text-anchor="start" font-weight="700" fill="#f5f9ff">reverse-api-engineer</text>
+</g>
+<rect x="430" y="203" width="44" height="30" rx="6" fill="none" stroke="#455369" stroke-dasharray="3 4"/>
+<rect x="482" y="203" width="44" height="30" rx="6" fill="none" stroke="#455369" stroke-dasharray="3 4"/>
+<rect x="534" y="203" width="44" height="30" rx="6" fill="none" stroke="#455369" stroke-dasharray="3 4"/>
+<rect x="586" y="203" width="44" height="30" rx="6" fill="none" stroke="#455369" stroke-dasharray="3 4"/>
+<rect x="638" y="203" width="44" height="30" rx="6" fill="#1d5145"/><circle cx="660" cy="218" r="2.5" fill="#aed5c8"/>
+<rect x="690" y="203" width="44" height="30" rx="6" fill="#9dd8bd"/><text x="712" y="224" font-size="17" text-anchor="middle" font-weight="700" fill="#103d34">7</text>
+<rect x="742" y="203" width="44" height="30" rx="6" fill="#9dd8bd"/><text x="764" y="224" font-size="17" text-anchor="middle" font-weight="700" fill="#103d34">6</text>
+<text x="900" y="225" font-size="20" text-anchor="end" font-weight="700" fill="#ffbf7a">+1,522</text>
+<text x="28" y="272" font-size="16" text-anchor="start" font-weight="500" fill="#8fa8c8">04</text>
+<g font-family="Consolas, Menlo, monospace">
+<text x="67" y="261" font-size="13" text-anchor="start" font-weight="500" fill="#adc0da">pingdotgg</text>
+<text x="67" y="280" font-size="17" text-anchor="start" font-weight="700" fill="#f5f9ff">t3code</text>
+</g>
+<rect x="430" y="251" width="44" height="30" rx="6" fill="none" stroke="#455369" stroke-dasharray="3 4"/>
+<rect x="482" y="251" width="44" height="30" rx="6" fill="none" stroke="#455369" stroke-dasharray="3 4"/>
+<rect x="534" y="251" width="44" height="30" rx="6" fill="none" stroke="#455369" stroke-dasharray="3 4"/>
+<rect x="586" y="251" width="44" height="30" rx="6" fill="none" stroke="#455369" stroke-dasharray="3 4"/>
+<rect x="638" y="251" width="44" height="30" rx="6" fill="#1d5145"/><circle cx="660" cy="266" r="2.5" fill="#aed5c8"/>
+<rect x="690" y="251" width="44" height="30" rx="6" fill="#366e64"/><text x="712" y="272" font-size="17" text-anchor="middle" font-weight="700" fill="#f5f9ff">14</text>
+<rect x="742" y="251" width="44" height="30" rx="6" fill="#366e64"/><text x="764" y="272" font-size="17" text-anchor="middle" font-weight="700" fill="#f5f9ff">14</text>
+<text x="900" y="273" font-size="20" text-anchor="end" font-weight="700" fill="#ffbf7a">+1,283</text>
+<text x="28" y="320" font-size="16" text-anchor="start" font-weight="500" fill="#8fa8c8">05</text>
+<g font-family="Consolas, Menlo, monospace">
+<text x="67" y="309" font-size="13" text-anchor="start" font-weight="500" fill="#adc0da">google-gemini</text>
+<text x="67" y="328" font-size="17" text-anchor="start" font-weight="700" fill="#f5f9ff">demolab</text>
+</g>
+<rect x="430" y="299" width="44" height="30" rx="6" fill="none" stroke="#455369" stroke-dasharray="3 4"/>
+<rect x="482" y="299" width="44" height="30" rx="6" fill="none" stroke="#455369" stroke-dasharray="3 4"/>
+<rect x="534" y="299" width="44" height="30" rx="6" fill="none" stroke="#455369" stroke-dasharray="3 4"/>
+<rect x="586" y="299" width="44" height="30" rx="6" fill="none" stroke="#455369" stroke-dasharray="3 4"/>
+<rect x="638" y="299" width="44" height="30" rx="6" fill="#1d5145"/><circle cx="660" cy="314" r="2.5" fill="#aed5c8"/>
+<rect x="690" y="299" width="44" height="30" rx="6" fill="#ffbf7a"/><text x="712" y="320" font-size="17" text-anchor="middle" font-weight="700" fill="#103d34">2</text>
+<rect x="742" y="299" width="44" height="30" rx="6" fill="#ffbf7a"/><text x="764" y="320" font-size="17" text-anchor="middle" font-weight="700" fill="#103d34">2</text>
+<text x="900" y="321" font-size="20" text-anchor="end" font-weight="700" fill="#ffbf7a">+882</text>
+<path d="M28 341H900" stroke="#31425d"/>
+<text x="28" y="370" font-size="15" text-anchor="start" font-weight="600" fill="#f5f9ff">Daily Trending rank</text>
+<g transform="translate(194 0)">
+<rect x="0" y="358" width="12" height="12" rx="3" fill="#ffbf7a"/><text x="20" y="370" font-size="15" text-anchor="start" font-weight="500" fill="#cfdef2">1-3</text>
+<rect x="78" y="358" width="12" height="12" rx="3" fill="#9dd8bd"/><text x="98" y="370" font-size="15" text-anchor="start" font-weight="500" fill="#cfdef2">4-10</text>
+<rect x="156" y="358" width="12" height="12" rx="3" fill="#366e64"/><text x="176" y="370" font-size="15" text-anchor="start" font-weight="500" fill="#cfdef2">11+</text>
+</g>
+<circle cx="444" cy="364" r="3" fill="#8496ad"/>
+<text x="456" y="370" font-size="15" text-anchor="start" font-weight="500" fill="#cfdef2">Off chart</text>
+<rect x="550" y="357" width="18" height="13" rx="3" fill="none" stroke="#8496ad" stroke-dasharray="3 3"/>
+<text x="578" y="370" font-size="15" text-anchor="start" font-weight="500" fill="#cfdef2">No snapshot</text>
+<text x="900" y="370" font-size="16" text-anchor="end" font-weight="700" fill="#f5f9ff">starGrow</text>
+</g>
+</svg>

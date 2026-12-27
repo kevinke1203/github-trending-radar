@@ -1,0 +1,12 @@
+# 开源雷达 · 往期日报
+
+[最新一期](../README.md) · [English](../README.en.md)
+
+## 2026-12
+
+| 日期 | 选读 | 涨星第一 | 新星 | 持续热门 | 国产精选 | 数据 |
+|:---|:---|:---|---:|---:|---:|:---|
+| [2026-12-26](./2026-12-26.md) | [Thysrael/Horizon](https://github.com/Thysrael/Horizon) | [RxinnotRstar/Rxinns-video-museum](https://github.com/RxinnotRstar/Rxinns-video-museum) | [3](./2026-12-26.md#潜力新星榜) | [4](./2026-12-26.md#持续热门榜) | [3](./2026-12-26.md#国产开源精选) | [JSON](./2026-12-26.json) |
+| [2026-12-25](./2026-12-25.md) | [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | [4](./2026-12-25.md#潜力新星榜) | [2](./2026-12-25.md#持续热门榜) | [3](./2026-12-25.md#国产开源精选) | [JSON](./2026-12-25.json) |
+| [2026-12-24](./2026-12-24.md) | [google-gemini/demolab](https://github.com/google-gemini/demolab) | [stablyai/orca](https://github.com/stablyai/orca) | [5](./2026-12-24.md#潜力新星榜) | [0](./2026-12-24.md#持续热门榜) | [3](./2026-12-24.md#国产开源精选) | [JSON](./2026-12-24.json) |
+| [2026-12-23](./2026-12-23.md) | [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA) | [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA) | [3](./2026-12-23.md#潜力新星榜) | [0](./2026-12-23.md#持续热门榜) | [3](./2026-12-23.md#国产开源精选) | [JSON](./2026-12-23.json) |

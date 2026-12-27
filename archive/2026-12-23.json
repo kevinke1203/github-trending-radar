@@ -1,0 +1,204 @@
+{
+  "day": "2026-12-23",
+  "capturedAt": "2026-12-23T15:39:10.109Z",
+  "boards": {
+    "gainers": [
+      {
+        "position": 1,
+        "repo": "NVIDIA/NOCA",
+        "date": "2026-12-23",
+        "rank": 1,
+        "stars": 10498,
+        "gained": 2976,
+        "streak": 1,
+        "net": null,
+        "license": "Apache-2.0"
+      },
+      {
+        "position": 2,
+        "repo": "Leonxlnx/cinetic",
+        "date": "2026-12-23",
+        "rank": 19,
+        "stars": 11232,
+        "gained": 1287,
+        "streak": 1,
+        "net": null,
+        "license": "MIT"
+      },
+      {
+        "position": 3,
+        "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+        "date": "2026-12-23",
+        "rank": 14,
+        "stars": 168135,
+        "gained": 1255,
+        "streak": 1,
+        "net": null,
+        "license": "MIT"
+      },
+      {
+        "position": 4,
+        "repo": "google/GNM",
+        "date": "2026-12-23",
+        "rank": 2,
+        "stars": 8809,
+        "gained": 1059,
+        "streak": 1,
+        "net": null,
+        "license": "Apache-2.0"
+      },
+      {
+        "position": 5,
+        "repo": "hacksider/Deep-Live-Cam",
+        "date": "2026-12-23",
+        "rank": 20,
+        "stars": 101297,
+        "gained": 858,
+        "streak": 1,
+        "net": null,
+        "license": "AGPL-3.0"
+      },
+      {
+        "position": 6,
+        "repo": "google-research/harness2",
+        "date": "2026-12-23",
+        "rank": 8,
+        "stars": 32882,
+        "gained": 839,
+        "streak": 1,
+        "net": null,
+        "license": "Apache-2.0"
+      },
+      {
+        "position": 7,
+        "repo": "openhackai/OpenHack",
+        "date": "2026-12-23",
+        "rank": 10,
+        "stars": 5527,
+        "gained": 821,
+        "streak": 1,
+        "net": null,
+        "license": "AGPL-3.0"
+      },
+      {
+        "position": 8,
+        "repo": "HKUDS/Vibe-Trading",
+        "date": "2026-12-23",
+        "rank": 6,
+        "stars": 42927,
+        "gained": 744,
+        "streak": 1,
+        "net": null,
+        "license": "MIT"
+      },
+      {
+        "position": 9,
+        "repo": "fastrepl/anarlog",
+        "date": "2026-12-23",
+        "rank": 15,
+        "stars": 13643,
+        "gained": 648,
+        "streak": 1,
+        "net": null,
+        "license": "MIT"
+      },
+      {
+        "position": 10,
+        "repo": "MengTo/Skills",
+        "date": "2026-12-23",
+        "rank": 11,
+        "stars": 13506,
+        "gained": 571,
+        "streak": 1,
+        "net": null,
+        "license": "MIT"
+      }
+    ],
+    "rising": [
+      {
+        "position": 1,
+        "repo": "openhackai/OpenHack",
+        "date": "2026-12-23",
+        "rank": 10,
+        "stars": 5527,
+        "gained": 821,
+        "share": "14.85%",
+        "streak": 1,
+        "net": null,
+        "license": "AGPL-3.0"
+      },
+      {
+        "position": 2,
+        "repo": "google/GNM",
+        "date": "2026-12-23",
+        "rank": 2,
+        "stars": 8809,
+        "gained": 1059,
+        "share": "12.02%",
+        "streak": 1,
+        "net": null,
+        "license": "Apache-2.0"
+      },
+      {
+        "position": 3,
+        "repo": "Jakubantalik/transitions.dev",
+        "date": "2026-12-23",
+        "rank": 17,
+        "stars": 7770,
+        "gained": 495,
+        "share": "6.37%",
+        "streak": 1,
+        "net": null,
+        "license": null
+      }
+    ],
+    "lasting": [],
+    "china": [
+      {
+        "position": 1,
+        "repo": "HKUDS/Vibe-Trading",
+        "date": "2026-12-23",
+        "rank": 6,
+        "stars": 42927,
+        "gained": 744,
+        "streak": 1,
+        "net": null,
+        "origin": {
+          "name": "香港大学 HKUDS",
+          "url": "https://github.com/HKUDS/Vibe-Trading/blob/main/pyproject.toml#L8-L10"
+        },
+        "license": "MIT"
+      },
+      {
+        "position": 2,
+        "repo": "deepseek-ai/3FS",
+        "date": "2026-12-23",
+        "rank": 3,
+        "stars": 12435,
+        "gained": 494,
+        "streak": 1,
+        "net": null,
+        "origin": {
+          "name": "深度求索 DeepSeek",
+          "url": "https://github.com/deepseek-ai/3FS/blob/main/LICENSE"
+        },
+        "license": "MIT"
+      },
+      {
+        "position": 3,
+        "repo": "alibaba/open-code-review",
+        "date": "2026-12-23",
+        "rank": 9,
+        "stars": 60255,
+        "gained": 419,
+        "streak": 1,
+        "net": null,
+        "origin": {
+          "name": "阿里巴巴 Alibaba",
+          "url": "https://github.com/alibaba/open-code-review#readme"
+        },
+        "license": "Apache-2.0"
+      }
+    ]
+  }
+}

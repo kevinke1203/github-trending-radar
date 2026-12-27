@@ -1,0 +1,146 @@
+{
+  "date": "2026-12-23",
+  "capturedAt": "2026-12-23T15:39:10.109Z",
+  "projects": [
+    {
+      "rank": 1,
+      "repo": "NVIDIA/NOCA",
+      "language": "Python",
+      "stars": 10498,
+      "gained": 2976
+    },
+    {
+      "rank": 2,
+      "repo": "google/GNM",
+      "language": "Python",
+      "stars": 8809,
+      "gained": 1059
+    },
+    {
+      "rank": 3,
+      "repo": "deepseek-ai/3FS",
+      "language": "C++",
+      "stars": 12435,
+      "gained": 494
+    },
+    {
+      "rank": 4,
+      "repo": "google/skills",
+      "language": "Python",
+      "stars": 27036,
+      "gained": 430
+    },
+    {
+      "rank": 5,
+      "repo": "sickn33/agentic-awesome-skills",
+      "language": "Python",
+      "stars": 54603,
+      "gained": 539
+    },
+    {
+      "rank": 6,
+      "repo": "HKUDS/Vibe-Trading",
+      "language": "Python",
+      "stars": 42927,
+      "gained": 744
+    },
+    {
+      "rank": 7,
+      "repo": "NVIDIA/garak",
+      "language": "Python",
+      "stars": 12809,
+      "gained": 508
+    },
+    {
+      "rank": 8,
+      "repo": "google-research/harness2",
+      "language": "Python",
+      "stars": 32882,
+      "gained": 839
+    },
+    {
+      "rank": 9,
+      "repo": "alibaba/open-code-review",
+      "language": "Go",
+      "stars": 60255,
+      "gained": 419
+    },
+    {
+      "rank": 10,
+      "repo": "openhackai/OpenHack",
+      "language": "TypeScript",
+      "stars": 5527,
+      "gained": 821
+    },
+    {
+      "rank": 11,
+      "repo": "MengTo/Skills",
+      "language": "HTML",
+      "stars": 13506,
+      "gained": 571
+    },
+    {
+      "rank": 12,
+      "repo": "1jehuang/jcode",
+      "language": "Rust",
+      "stars": 23889,
+      "gained": 269
+    },
+    {
+      "rank": 13,
+      "repo": "twbs/bootstrap",
+      "language": "JavaScript",
+      "stars": 175566,
+      "gained": 310
+    },
+    {
+      "rank": 14,
+      "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "language": "Python",
+      "stars": 168135,
+      "gained": 1255
+    },
+    {
+      "rank": 15,
+      "repo": "fastrepl/anarlog",
+      "language": "Rust",
+      "stars": 13643,
+      "gained": 648
+    },
+    {
+      "rank": 16,
+      "repo": "earendil-works/pi",
+      "language": "TypeScript",
+      "stars": 128848,
+      "gained": 534
+    },
+    {
+      "rank": 17,
+      "repo": "Jakubantalik/transitions.dev",
+      "language": "HTML",
+      "stars": 7770,
+      "gained": 495
+    },
+    {
+      "rank": 18,
+      "repo": "vitejs/vite",
+      "language": "TypeScript",
+      "stars": 84963,
+      "gained": 291
+    },
+    {
+      "rank": 19,
+      "repo": "Leonxlnx/cinetic",
+      "language": "TypeScript",
+      "stars": 11232,
+      "gained": 1287
+    },
+    {
+      "rank": 20,
+      "repo": "hacksider/Deep-Live-Cam",
+      "language": "Python",
+      "stars": 101297,
+      "gained": 858
+    }
+  ]
+}

@@ -1,0 +1,228 @@
+{
+  "day": "2026-12-24",
+  "capturedAt": "2026-12-24T15:44:29.120Z",
+  "boards": {
+    "gainers": [
+      {
+        "position": 1,
+        "repo": "stablyai/orca",
+        "date": "2026-12-24",
+        "rank": 6,
+        "stars": 210171,
+        "gained": 3007,
+        "streak": 1,
+        "net": null,
+        "license": "MIT"
+      },
+      {
+        "position": 2,
+        "repo": "NVIDIA/NOCA",
+        "date": "2026-12-24",
+        "rank": 4,
+        "stars": 11922,
+        "gained": 1654,
+        "streak": 2,
+        "net": 1424,
+        "license": "Apache-2.0"
+      },
+      {
+        "position": 3,
+        "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+        "date": "2026-12-24",
+        "rank": 1,
+        "stars": 169463,
+        "gained": 1267,
+        "streak": 2,
+        "net": 1328,
+        "license": "MIT"
+      },
+      {
+        "position": 4,
+        "repo": "pingdotgg/t3code",
+        "date": "2026-12-24",
+        "rank": 14,
+        "stars": 110555,
+        "gained": 1050,
+        "streak": 1,
+        "net": null,
+        "license": "MIT"
+      },
+      {
+        "position": 5,
+        "repo": "kalil0321/reverse-api-engineer",
+        "date": "2026-12-24",
+        "rank": 7,
+        "stars": 9527,
+        "gained": 851,
+        "streak": 1,
+        "net": null,
+        "license": "MIT"
+      },
+      {
+        "position": 6,
+        "repo": "google-gemini/demolab",
+        "date": "2026-12-24",
+        "rank": 2,
+        "stars": 9119,
+        "gained": 550,
+        "streak": 1,
+        "net": null,
+        "license": "Apache-2.0"
+      },
+      {
+        "position": 7,
+        "repo": "hacksider/Deep-Live-Cam",
+        "date": "2026-12-24",
+        "rank": 9,
+        "stars": 101680,
+        "gained": 447,
+        "streak": 2,
+        "net": 383,
+        "license": "AGPL-3.0"
+      },
+      {
+        "position": 8,
+        "repo": "alibaba/open-code-review",
+        "date": "2026-12-24",
+        "rank": 10,
+        "stars": 60691,
+        "gained": 440,
+        "streak": 2,
+        "net": 436,
+        "license": "Apache-2.0"
+      },
+      {
+        "position": 9,
+        "repo": "anthropics/sandbox-runtime",
+        "date": "2026-12-24",
+        "rank": 15,
+        "stars": 8216,
+        "gained": 429,
+        "streak": 1,
+        "net": null,
+        "license": "Apache-2.0"
+      },
+      {
+        "position": 10,
+        "repo": "earendil-works/pi",
+        "date": "2026-12-24",
+        "rank": 5,
+        "stars": 129251,
+        "gained": 424,
+        "streak": 2,
+        "net": 403,
+        "license": "MIT"
+      }
+    ],
+    "rising": [
+      {
+        "position": 1,
+        "repo": "x119/OpenIHU",
+        "date": "2026-12-24",
+        "rank": 18,
+        "stars": 194,
+        "gained": 37,
+        "share": "19.07%",
+        "streak": 1,
+        "net": null,
+        "license": null
+      },
+      {
+        "position": 2,
+        "repo": "kalil0321/reverse-api-engineer",
+        "date": "2026-12-24",
+        "rank": 7,
+        "stars": 9527,
+        "gained": 851,
+        "share": "8.93%",
+        "streak": 1,
+        "net": null,
+        "license": "MIT"
+      },
+      {
+        "position": 3,
+        "repo": "google-gemini/demolab",
+        "date": "2026-12-24",
+        "rank": 2,
+        "stars": 9119,
+        "gained": 550,
+        "share": "6.03%",
+        "streak": 1,
+        "net": null,
+        "license": "Apache-2.0"
+      },
+      {
+        "position": 4,
+        "repo": "anthropics/sandbox-runtime",
+        "date": "2026-12-24",
+        "rank": 15,
+        "stars": 8216,
+        "gained": 429,
+        "share": "5.22%",
+        "streak": 1,
+        "net": null,
+        "license": "Apache-2.0"
+      },
+      {
+        "position": 5,
+        "repo": "pydantic/monty",
+        "date": "2026-12-24",
+        "rank": 16,
+        "stars": 9781,
+        "gained": 124,
+        "share": "1.27%",
+        "streak": 1,
+        "net": null,
+        "license": "MIT"
+      }
+    ],
+    "lasting": [],
+    "china": [
+      {
+        "position": 1,
+        "repo": "alibaba/open-code-review",
+        "date": "2026-12-24",
+        "rank": 10,
+        "stars": 60691,
+        "gained": 440,
+        "streak": 2,
+        "net": 436,
+        "origin": {
+          "name": "阿里巴巴 Alibaba",
+          "url": "https://github.com/alibaba/open-code-review#readme"
+        },
+        "license": "Apache-2.0"
+      },
+      {
+        "position": 2,
+        "repo": "HKUDS/Vibe-Trading",
+        "date": "2026-12-23",
+        "rank": 6,
+        "stars": 42927,
+        "gained": 744,
+        "streak": 1,
+        "net": null,
+        "origin": {
+          "name": "香港大学 HKUDS",
+          "url": "https://github.com/HKUDS/Vibe-Trading/blob/main/pyproject.toml#L8-L10"
+        },
+        "license": "MIT"
+      },
+      {
+        "position": 3,
+        "repo": "deepseek-ai/3FS",
+        "date": "2026-12-23",
+        "rank": 3,
+        "stars": 12435,
+        "gained": 494,
+        "streak": 1,
+        "net": null,
+        "origin": {
+          "name": "深度求索 DeepSeek",
+          "url": "https://github.com/deepseek-ai/3FS/blob/main/LICENSE"
+        },
+        "license": "MIT"
+      }
+    ]
+  }
+}
