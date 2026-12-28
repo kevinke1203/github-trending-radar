@@ -1,0 +1,239 @@
+{
+  "day": "2026-12-27",
+  "capturedAt": "2026-12-27T15:54:01.500Z",
+  "boards": {
+    "gainers": [
+      {
+        "position": 1,
+        "repo": "Panniantong/Agent-Reach",
+        "date": "2026-12-27",
+        "rank": 3,
+        "stars": 126160,
+        "gained": 1925,
+        "streak": 1,
+        "net": null,
+        "license": "MIT"
+      },
+      {
+        "position": 2,
+        "repo": "Thysrael/Horizon",
+        "date": "2026-12-27",
+        "rank": 1,
+        "stars": 20615,
+        "gained": 1578,
+        "streak": 2,
+        "net": 1511,
+        "license": "MIT"
+      },
+      {
+        "position": 3,
+        "repo": "HeyPuter/everything",
+        "date": "2026-12-27",
+        "rank": 9,
+        "stars": 13605,
+        "gained": 1465,
+        "streak": 1,
+        "net": null,
+        "license": "MIT"
+      },
+      {
+        "position": 4,
+        "repo": "opendatalab/MinerU",
+        "date": "2026-12-27",
+        "rank": 6,
+        "stars": 86900,
+        "gained": 962,
+        "streak": 2,
+        "net": 910,
+        "license": null
+      },
+      {
+        "position": 5,
+        "repo": "0x0funky/agent-sprite-forge",
+        "date": "2026-12-27",
+        "rank": 2,
+        "stars": 8693,
+        "gained": 770,
+        "streak": 3,
+        "net": 1421,
+        "license": "MIT"
+      },
+      {
+        "position": 6,
+        "repo": "sergebulaev/linkedin-skills",
+        "date": "2026-12-27",
+        "rank": 4,
+        "stars": 7742,
+        "gained": 679,
+        "streak": 2,
+        "net": 710,
+        "license": "MIT"
+      },
+      {
+        "position": 7,
+        "repo": "google/or-tools",
+        "date": "2026-12-27",
+        "rank": 5,
+        "stars": 15784,
+        "gained": 645,
+        "streak": 2,
+        "net": 686,
+        "license": "Apache-2.0"
+      },
+      {
+        "position": 8,
+        "repo": "google-gemini/demolab",
+        "date": "2026-12-27",
+        "rank": 7,
+        "stars": 11128,
+        "gained": 505,
+        "streak": 4,
+        "net": 2009,
+        "license": "Apache-2.0"
+      },
+      {
+        "position": 9,
+        "repo": "openai/whisper",
+        "date": "2026-12-27",
+        "rank": 8,
+        "stars": 116045,
+        "gained": 249,
+        "streak": 1,
+        "net": null,
+        "license": "MIT"
+      },
+      {
+        "position": 10,
+        "repo": "NVIDIA/warp",
+        "date": "2026-12-27",
+        "rank": 11,
+        "stars": 7882,
+        "gained": 208,
+        "streak": 1,
+        "net": null,
+        "license": "Apache-2.0"
+      }
+    ],
+    "rising": [
+      {
+        "position": 1,
+        "repo": "0x0funky/agent-sprite-forge",
+        "date": "2026-12-27",
+        "rank": 2,
+        "stars": 8693,
+        "gained": 770,
+        "share": "8.86%",
+        "streak": 3,
+        "net": 1421,
+        "license": "MIT"
+      },
+      {
+        "position": 2,
+        "repo": "sergebulaev/linkedin-skills",
+        "date": "2026-12-27",
+        "rank": 4,
+        "stars": 7742,
+        "gained": 679,
+        "share": "8.77%",
+        "streak": 2,
+        "net": 710,
+        "license": "MIT"
+      },
+      {
+        "position": 3,
+        "repo": "lusor-ai/lusor",
+        "date": "2026-12-27",
+        "rank": 10,
+        "stars": 1455,
+        "gained": 46,
+        "share": "3.16%",
+        "streak": 1,
+        "net": null,
+        "license": "MIT"
+      },
+      {
+        "position": 4,
+        "repo": "NVIDIA/warp",
+        "date": "2026-12-27",
+        "rank": 11,
+        "stars": 7882,
+        "gained": 208,
+        "share": "2.64%",
+        "streak": 1,
+        "net": null,
+        "license": "Apache-2.0"
+      }
+    ],
+    "lasting": [
+      {
+        "position": 1,
+        "repo": "google-gemini/demolab",
+        "date": "2026-12-27",
+        "rank": 7,
+        "stars": 11128,
+        "gained": 505,
+        "streak": 4,
+        "net": 2009,
+        "license": "Apache-2.0"
+      },
+      {
+        "position": 2,
+        "repo": "0x0funky/agent-sprite-forge",
+        "date": "2026-12-27",
+        "rank": 2,
+        "stars": 8693,
+        "gained": 770,
+        "streak": 3,
+        "net": 1421,
+        "license": "MIT"
+      }
+    ],
+    "china": [
+      {
+        "position": 1,
+        "repo": "alibaba/open-code-review",
+        "date": "2026-12-26",
+        "rank": 8,
+        "stars": 61666,
+        "gained": 437,
+        "streak": 4,
+        "net": 1411,
+        "origin": {
+          "name": "阿里巴巴 Alibaba",
+          "url": "https://github.com/alibaba/open-code-review#readme"
+        },
+        "license": "Apache-2.0"
+      },
+      {
+        "position": 2,
+        "repo": "HKUDS/Vibe-Trading",
+        "date": "2026-12-23",
+        "rank": 6,
+        "stars": 42927,
+        "gained": 744,
+        "streak": 1,
+        "net": null,
+        "origin": {
+          "name": "香港大学 HKUDS",
+          "url": "https://github.com/HKUDS/Vibe-Trading/blob/main/pyproject.toml#L8-L10"
+        },
+        "license": "MIT"
+      },
+      {
+        "position": 3,
+        "repo": "deepseek-ai/3FS",
+        "date": "2026-12-23",
+        "rank": 3,
+        "stars": 12435,
+        "gained": 494,
+        "streak": 1,
+        "net": null,
+        "origin": {
+          "name": "深度求索 DeepSeek",
+          "url": "https://github.com/deepseek-ai/3FS/blob/main/LICENSE"
+        },
+        "license": "MIT"
+      }
+    ]
+  }
+}

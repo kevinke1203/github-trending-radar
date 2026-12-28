@@ -1,0 +1,83 @@
+{
+  "date": "2026-12-27",
+  "capturedAt": "2026-12-27T15:54:01.500Z",
+  "projects": [
+    {
+      "rank": 1,
+      "repo": "Thysrael/Horizon",
+      "language": "Python",
+      "stars": 20615,
+      "gained": 1578
+    },
+    {
+      "rank": 2,
+      "repo": "0x0funky/agent-sprite-forge",
+      "language": "Python",
+      "stars": 8693,
+      "gained": 770
+    },
+    {
+      "rank": 3,
+      "repo": "Panniantong/Agent-Reach",
+      "language": "Python",
+      "stars": 126160,
+      "gained": 1925
+    },
+    {
+      "rank": 4,
+      "repo": "sergebulaev/linkedin-skills",
+      "language": "Python",
+      "stars": 7742,
+      "gained": 679
+    },
+    {
+      "rank": 5,
+      "repo": "google/or-tools",
+      "language": "C++",
+      "stars": 15784,
+      "gained": 645
+    },
+    {
+      "rank": 6,
+      "repo": "opendatalab/MinerU",
+      "language": "Python",
+      "stars": 86900,
+      "gained": 962
+    },
+    {
+      "rank": 7,
+      "repo": "google-gemini/demolab",
+      "language": "JavaScript",
+      "stars": 11128,
+      "gained": 505
+    },
+    {
+      "rank": 8,
+      "repo": "openai/whisper",
+      "language": "Python",
+      "stars": 116045,
+      "gained": 249
+    },
+    {
+      "rank": 9,
+      "repo": "HeyPuter/everything",
+      "language": "JavaScript",
+      "stars": 13605,
+      "gained": 1465
+    },
+    {
+      "rank": 10,
+      "repo": "lusor-ai/lusor",
+      "language": "TypeScript",
+      "stars": 1455,
+      "gained": 46
+    },
+    {
+      "rank": 11,
+      "repo": "NVIDIA/warp",
+      "language": "Python",
+      "stars": 7882,
+      "gained": 208
+    }
+  ]
+}

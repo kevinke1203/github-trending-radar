@@ -268,5 +268,35 @@
     "license": "MIT",
     "archived": false,
     "description": "Next generation frontend tooling. It's fast!"
+  },
+  "Panniantong/Agent-Reach": {
+    "created": "2026-02-24",
+    "license": "MIT",
+    "archived": false,
+    "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees."
+  },
+  "openai/whisper": {
+    "created": "2022-09-16",
+    "license": "MIT",
+    "archived": false,
+    "description": "Robust Speech Recognition via Large-Scale Weak Supervision"
+  },
+  "HeyPuter/everything": {
+    "created": "2026-10-13",
+    "license": "MIT",
+    "archived": false,
+    "description": "We're rebuilding and open-sourcing the world’s software from scratch."
+  },
+  "lusor-ai/lusor": {
+    "created": "2026-10-01",
+    "license": "MIT",
+    "archived": false,
+    "description": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale."
+  },
+  "NVIDIA/warp": {
+    "created": "2022-03-18",
+    "license": "Apache-2.0",
+    "archived": false,
+    "description": "A Python framework for GPU-accelerated simulation, robotics, and machine learning."
   }
 }
