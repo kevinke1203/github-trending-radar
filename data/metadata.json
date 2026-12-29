@@ -298,5 +298,17 @@
     "license": "Apache-2.0",
     "archived": false,
     "description": "A Python framework for GPU-accelerated simulation, robotics, and machine learning."
+  },
+  "thisnick/agent-wechat": {
+    "created": "2026-02-01",
+    "license": "MIT",
+    "archived": false,
+    "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端"
+  },
+  "BitterSecurity/Decepticon": {
+    "created": "2025-06-06",
+    "license": "Apache-2.0",
+    "archived": false,
+    "description": "Autonomous Hacking Agent for Red Team"
   }
 }

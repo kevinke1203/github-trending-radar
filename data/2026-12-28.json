@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-28",
+  "capturedAt": "2026-12-28T15:45:17.123Z",
+  "projects": [
+    {
+      "rank": 1,
+      "repo": "0x0funky/agent-sprite-forge",
+      "language": "Python",
+      "stars": 10268,
+      "gained": 1490
+    },
+    {
+      "rank": 2,
+      "repo": "Thysrael/Horizon",
+      "language": "Python",
+      "stars": 22309,
+      "gained": 1851
+    },
+    {
+      "rank": 3,
+      "repo": "thisnick/agent-wechat",
+      "language": "Rust",
+      "stars": 3172,
+      "gained": 873
+    },
+    {
+      "rank": 4,
+      "repo": "BitterSecurity/Decepticon",
+      "language": "Python",
+      "stars": 27219,
+      "gained": 1547
+    },
+    {
+      "rank": 5,
+      "repo": "NVIDIA/warp",
+      "language": "Python",
+      "stars": 8513,
+      "gained": 680
+    },
+    {
+      "rank": 6,
+      "repo": "lusor-ai/lusor",
+      "language": "TypeScript",
+      "stars": 2341,
+      "gained": 922
+    },
+    {
+      "rank": 7,
+      "repo": "google/or-tools",
+      "language": "C++",
+      "stars": 16360,
+      "gained": 604
+    },
+    {
+      "rank": 8,
+      "repo": "Panniantong/Agent-Reach",
+      "language": "Python",
+      "stars": 128185,
+      "gained": 2228
+    },
+    {
+      "rank": 9,
+      "repo": "opendatalab/MinerU",
+      "language": "Python",
+      "stars": 87980,
+      "gained": 1076
+    },
+    {
+      "rank": 10,
+      "repo": "sergebulaev/linkedin-skills",
+      "language": "Python",
+      "stars": 8628,
+      "gained": 911
+    }
+  ]
+}
