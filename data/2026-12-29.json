@@ -1,0 +1,83 @@
+{
+  "date": "2026-12-29",
+  "capturedAt": "2026-12-29T15:42:32.079Z",
+  "projects": [
+    {
+      "rank": 1,
+      "repo": "0x0funky/agent-sprite-forge",
+      "language": "Python",
+      "stars": 12442,
+      "gained": 2028
+    },
+    {
+      "rank": 2,
+      "repo": "BitterSecurity/Decepticon",
+      "language": "Python",
+      "stars": 29650,
+      "gained": 2514
+    },
+    {
+      "rank": 3,
+      "repo": "Thysrael/Horizon",
+      "language": "Python",
+      "stars": 23441,
+      "gained": 1223
+    },
+    {
+      "rank": 4,
+      "repo": "thisnick/agent-wechat",
+      "language": "Rust",
+      "stars": 4942,
+      "gained": 1875
+    },
+    {
+      "rank": 5,
+      "repo": "shinyobjectz/raea",
+      "language": "TypeScript",
+      "stars": 7293,
+      "gained": 222
+    },
+    {
+      "rank": 6,
+      "repo": "infiniflow/ragflow",
+      "language": "Go",
+      "stars": 96482,
+      "gained": 273
+    },
+    {
+      "rank": 7,
+      "repo": "Panniantong/Agent-Reach",
+      "language": "Python",
+      "stars": 129827,
+      "gained": 1682
+    },
+    {
+      "rank": 8,
+      "repo": "mattpocock/skills",
+      "language": "Shell",
+      "stars": 360363,
+      "gained": 1073
+    },
+    {
+      "rank": 9,
+      "repo": "pbakaus/impeccable",
+      "language": "Rust",
+      "stars": 132662,
+      "gained": 528
+    },
+    {
+      "rank": 10,
+      "repo": "HeyPuter/everything",
+      "language": "JavaScript",
+      "stars": 16774,
+      "gained": 865
+    },
+    {
+      "rank": 11,
+      "repo": "NousResearch/hermes-agent",
+      "language": "Python",
+      "stars": 277256,
+      "gained": 365
+    }
+  ]
+}
