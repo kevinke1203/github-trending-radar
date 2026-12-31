@@ -1,0 +1,118 @@
+{
+  "date": "2026-12-30",
+  "capturedAt": "2026-12-30T15:44:27.564Z",
+  "projects": [
+    {
+      "rank": 1,
+      "repo": "cursor/plugins",
+      "language": "TypeScript",
+      "stars": 32045,
+      "gained": 2631
+    },
+    {
+      "rank": 2,
+      "repo": "0x0funky/agent-sprite-forge",
+      "language": "Python",
+      "stars": 14479,
+      "gained": 2252
+    },
+    {
+      "rank": 3,
+      "repo": "mattpocock/skills",
+      "language": "Shell",
+      "stars": 361960,
+      "gained": 1703
+    },
+    {
+      "rank": 4,
+      "repo": "OpenBMB/VoxCPM",
+      "language": "Python",
+      "stars": 46459,
+      "gained": 487
+    },
+    {
+      "rank": 5,
+      "repo": "pbakaus/impeccable",
+      "language": "Rust",
+      "stars": 133694,
+      "gained": 1077
+    },
+    {
+      "rank": 6,
+      "repo": "BitterSecurity/Decepticon",
+      "language": "Python",
+      "stars": 31552,
+      "gained": 2028
+    },
+    {
+      "rank": 7,
+      "repo": "infiniflow/ragflow",
+      "language": "Go",
+      "stars": 97066,
+      "gained": 626
+    },
+    {
+      "rank": 8,
+      "repo": "thisnick/agent-wechat",
+      "language": "HTML",
+      "stars": 5742,
+      "gained": 978
+    },
+    {
+      "rank": 9,
+      "repo": "coreyhaines31/marketingskills",
+      "language": "JavaScript",
+      "stars": 69708,
+      "gained": 375
+    },
+    {
+      "rank": 10,
+      "repo": "opendatalab/MinerU",
+      "language": "Python",
+      "stars": 89419,
+      "gained": 487
+    },
+    {
+      "rank": 11,
+      "repo": "firecrawl/firecrawl",
+      "language": "TypeScript",
+      "stars": 226000,
+      "gained": 504
+    },
+    {
+      "rank": 12,
+      "repo": "obra/superpowers",
+      "language": "Shell",
+      "stars": 345918,
+      "gained": 584
+    },
+    {
+      "rank": 13,
+      "repo": "physicsdolphin/nv-uefi-unlocker",
+      "language": "Rust",
+      "stars": 5379,
+      "gained": 1217
+    },
+    {
+      "rank": 14,
+      "repo": "yushui2022/Moltskin-Browser",
+      "language": "Python",
+      "stars": 2631,
+      "gained": 600
+    },
+    {
+      "rank": 15,
+      "repo": "NousResearch/hermes-agent",
+      "language": "Python",
+      "stars": 277983,
+      "gained": 779
+    },
+    {
+      "rank": 16,
+      "repo": "togg53192-cmd/jailbreaks",
+      "language": null,
+      "stars": 32536,
+      "gained": 1158
+    }
+  ]
+}

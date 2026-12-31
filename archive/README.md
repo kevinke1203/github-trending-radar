@@ -1,11 +1,12 @@
 # 开源雷达 · 往期日报
 
-[今日、本周与本月涨星榜](../README.md) · [最新一期](./2026-12-29.md) · [English](./latest.en.md)
+[今日、本周与本月涨星榜](../README.md) · [最新一期](./2026-12-30.md) · [English](./latest.en.md)
 
 ## 2026-12
 
 | 日期 | 选读 | 涨星第一 | 新星 | 持续热门 | 国产精选 | 数据 |
 |:---|:---|:---|---:|---:|---:|:---|
+| [2026-12-30](./2026-12-30.md) | [cursor/plugins](https://github.com/cursor/plugins) | [cursor/plugins](https://github.com/cursor/plugins) | [3](./2026-12-30.md#潜力新星榜) | [3](./2026-12-30.md#持续热门榜) | [1](./2026-12-30.md#国产开源精选) | [JSON](./2026-12-30.json) |
 | [2026-12-29](./2026-12-29.md) | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | [2](./2026-12-29.md#潜力新星榜) | [3](./2026-12-29.md#持续热门榜) | [3](./2026-12-29.md#国产开源精选) | [JSON](./2026-12-29.json) |
 | [2026-12-28](./2026-12-28.md) | [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | [4](./2026-12-28.md#潜力新星榜) | [5](./2026-12-28.md#持续热门榜) | [3](./2026-12-28.md#国产开源精选) | [JSON](./2026-12-28.json) |
 | [2026-12-27](./2026-12-27.md) | [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | [4](./2026-12-27.md#潜力新星榜) | [2](./2026-12-27.md#持续热门榜) | [3](./2026-12-27.md#国产开源精选) | [JSON](./2026-12-27.json) |

@@ -1,0 +1,208 @@
+{
+  "day": "2026-12-30",
+  "capturedAt": "2026-12-30T15:44:27.564Z",
+  "boards": {
+    "gainers": [
+      {
+        "position": 1,
+        "repo": "cursor/plugins",
+        "date": "2026-12-30",
+        "rank": 1,
+        "stars": 32045,
+        "gained": 2631,
+        "streak": 1,
+        "net": null,
+        "license": null
+      },
+      {
+        "position": 2,
+        "repo": "0x0funky/agent-sprite-forge",
+        "date": "2026-12-30",
+        "rank": 2,
+        "stars": 14479,
+        "gained": 2252,
+        "streak": 6,
+        "net": 7207,
+        "license": "MIT"
+      },
+      {
+        "position": 3,
+        "repo": "BitterSecurity/Decepticon",
+        "date": "2026-12-30",
+        "rank": 6,
+        "stars": 31552,
+        "gained": 2028,
+        "streak": 3,
+        "net": 4333,
+        "license": "Apache-2.0"
+      },
+      {
+        "position": 4,
+        "repo": "mattpocock/skills",
+        "date": "2026-12-30",
+        "rank": 3,
+        "stars": 361960,
+        "gained": 1703,
+        "streak": 2,
+        "net": 1597,
+        "license": "MIT"
+      },
+      {
+        "position": 5,
+        "repo": "physicsdolphin/nv-uefi-unlocker",
+        "date": "2026-12-30",
+        "rank": 13,
+        "stars": 5379,
+        "gained": 1217,
+        "streak": 1,
+        "net": null,
+        "license": "GPL-2.0"
+      },
+      {
+        "position": 6,
+        "repo": "togg53192-cmd/jailbreaks",
+        "date": "2026-12-30",
+        "rank": 16,
+        "stars": 32536,
+        "gained": 1158,
+        "streak": 1,
+        "net": null,
+        "license": null
+      },
+      {
+        "position": 7,
+        "repo": "pbakaus/impeccable",
+        "date": "2026-12-30",
+        "rank": 5,
+        "stars": 133694,
+        "gained": 1077,
+        "streak": 2,
+        "net": 1032,
+        "license": "Apache-2.0"
+      },
+      {
+        "position": 8,
+        "repo": "thisnick/agent-wechat",
+        "date": "2026-12-30",
+        "rank": 8,
+        "stars": 5742,
+        "gained": 978,
+        "streak": 3,
+        "net": 2570,
+        "license": "MIT"
+      },
+      {
+        "position": 9,
+        "repo": "NousResearch/hermes-agent",
+        "date": "2026-12-30",
+        "rank": 15,
+        "stars": 277983,
+        "gained": 779,
+        "streak": 2,
+        "net": 727,
+        "license": null
+      },
+      {
+        "position": 10,
+        "repo": "infiniflow/ragflow",
+        "date": "2026-12-30",
+        "rank": 7,
+        "stars": 97066,
+        "gained": 626,
+        "streak": 2,
+        "net": 584,
+        "license": "Apache-2.0"
+      }
+    ],
+    "rising": [
+      {
+        "position": 1,
+        "repo": "yushui2022/Moltskin-Browser",
+        "date": "2026-12-30",
+        "rank": 14,
+        "stars": 2631,
+        "gained": 600,
+        "share": "22.81%",
+        "streak": 1,
+        "net": null,
+        "license": "MIT"
+      },
+      {
+        "position": 2,
+        "repo": "physicsdolphin/nv-uefi-unlocker",
+        "date": "2026-12-30",
+        "rank": 13,
+        "stars": 5379,
+        "gained": 1217,
+        "share": "22.63%",
+        "streak": 1,
+        "net": null,
+        "license": "GPL-2.0"
+      },
+      {
+        "position": 3,
+        "repo": "thisnick/agent-wechat",
+        "date": "2026-12-30",
+        "rank": 8,
+        "stars": 5742,
+        "gained": 978,
+        "share": "17.03%",
+        "streak": 3,
+        "net": 2570,
+        "license": "MIT"
+      }
+    ],
+    "lasting": [
+      {
+        "position": 1,
+        "repo": "0x0funky/agent-sprite-forge",
+        "date": "2026-12-30",
+        "rank": 2,
+        "stars": 14479,
+        "gained": 2252,
+        "streak": 6,
+        "net": 7207,
+        "license": "MIT"
+      },
+      {
+        "position": 2,
+        "repo": "BitterSecurity/Decepticon",
+        "date": "2026-12-30",
+        "rank": 6,
+        "stars": 31552,
+        "gained": 2028,
+        "streak": 3,
+        "net": 4333,
+        "license": "Apache-2.0"
+      },
+      {
+        "position": 3,
+        "repo": "thisnick/agent-wechat",
+        "date": "2026-12-30",
+        "rank": 8,
+        "stars": 5742,
+        "gained": 978,
+        "streak": 3,
+        "net": 2570,
+        "license": "MIT"
+      }
+    ],
+    "china": [
+      {
+        "position": 1,
+        "repo": "alibaba/open-code-review",
+        "date": "2026-12-26",
+        "rank": 8,
+        "stars": 61666,
+        "gained": 437,
+        "streak": 4,
+        "net": 1411,
+        "origin": {
+          "name": "阿里巴巴 Alibaba",
+          "url": "https://github.com/alibaba/open-code-review#readme"
+        },
+        "license": "Apache-2.0"
+      }
+    ]
+  }
+}
