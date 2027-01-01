@@ -388,5 +388,35 @@
     "license": null,
     "archived": false,
     "description": "LIST OF ALL MY JAILBREAKS"
+  },
+  "bytedance/deer-flow": {
+    "created": "2025-05-07",
+    "license": "MIT",
+    "archived": false,
+    "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours."
+  },
+  "KeygraphHQ/shannon": {
+    "created": "2025-09-27",
+    "license": "AGPL-3.0",
+    "archived": false,
+    "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production."
+  },
+  "soxoj/maigret": {
+    "created": "2020-06-27",
+    "license": "MIT",
+    "archived": false,
+    "description": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites"
+  },
+  "hatchet-dev/hatchet": {
+    "created": "2023-12-15",
+    "license": "MIT",
+    "archived": false,
+    "description": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows"
+  },
+  "OpenBMB/MiniCPM-o": {
+    "created": "2024-01-29",
+    "license": "Apache-2.0",
+    "archived": false,
+    "description": "See, listen, and speak while thinking and acting."
   }
 }

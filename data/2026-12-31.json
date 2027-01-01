@@ -1,0 +1,83 @@
+{
+  "date": "2026-12-31",
+  "capturedAt": "2026-12-31T15:51:43.116Z",
+  "projects": [
+    {
+      "rank": 1,
+      "repo": "0x0funky/agent-sprite-forge",
+      "language": "Python",
+      "stars": 15658,
+      "gained": 1251
+    },
+    {
+      "rank": 2,
+      "repo": "mattpocock/skills",
+      "language": "Shell",
+      "stars": 363294,
+      "gained": 1482
+    },
+    {
+      "rank": 3,
+      "repo": "KeygraphHQ/shannon",
+      "language": "TypeScript",
+      "stars": 55832,
+      "gained": 178
+    },
+    {
+      "rank": 4,
+      "repo": "opendatalab/MinerU",
+      "language": "Python",
+      "stars": 90337,
+      "gained": 971
+    },
+    {
+      "rank": 5,
+      "repo": "soxoj/maigret",
+      "language": "Python",
+      "stars": 42719,
+      "gained": 134
+    },
+    {
+      "rank": 6,
+      "repo": "firecrawl/firecrawl",
+      "language": "TypeScript",
+      "stars": 227056,
+      "gained": 1192
+    },
+    {
+      "rank": 7,
+      "repo": "shinyobjectz/raea",
+      "language": "TypeScript",
+      "stars": 9167,
+      "gained": 430
+    },
+    {
+      "rank": 8,
+      "repo": "hatchet-dev/hatchet",
+      "language": "Go",
+      "stars": 8658,
+      "gained": 22
+    },
+    {
+      "rank": 9,
+      "repo": "bytedance/deer-flow",
+      "language": "Python",
+      "stars": 88102,
+      "gained": 403
+    },
+    {
+      "rank": 10,
+      "repo": "physicsdolphin/nv-uefi-unlocker",
+      "language": "Rust",
+      "stars": 7280,
+      "gained": 1777
+    },
+    {
+      "rank": 11,
+      "repo": "OpenBMB/MiniCPM-o",
+      "language": "Python",
+      "stars": 27928,
+      "gained": 208
+    }
+  ]
+}
