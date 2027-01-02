@@ -418,5 +418,53 @@
     "license": "Apache-2.0",
     "archived": false,
     "description": "See, listen, and speak while thinking and acting."
+  },
+  "t8y2/motty": {
+    "created": "2026-10-22",
+    "license": "Apache-2.0",
+    "archived": false,
+    "description": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker."
+  },
+  "AlexsJones/llmfit": {
+    "created": "2026-02-15",
+    "license": "MIT",
+    "archived": false,
+    "description": "Hundreds of models & providers. One command to find what runs on your hardware."
+  },
+  "google/osv-scanner": {
+    "created": "2022-11-14",
+    "license": "Apache-2.0",
+    "archived": false,
+    "description": "Vulnerability scanner written in Go which uses the data provided by https://osv.dev"
+  },
+  "LadybirdBrowser/ladybird": {
+    "created": "2024-05-30",
+    "license": "BSD-2-Clause",
+    "archived": false,
+    "description": "Truly independent web browser"
+  },
+  "unslothai/unsloth": {
+    "created": "2023-11-29",
+    "license": "Apache-2.0",
+    "archived": false,
+    "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more."
+  },
+  "huggingface/speech-to-speech": {
+    "created": "2024-08-07",
+    "license": "Apache-2.0",
+    "archived": false,
+    "description": "Build voice agents with open-source models"
+  },
+  "NVIDIA/SkillEvaluator": {
+    "created": "2026-06-24",
+    "license": "Apache-2.0",
+    "archived": false,
+    "description": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository."
+  },
+  "DavidHDev/react-bits": {
+    "created": "2024-08-06",
+    "license": null,
+    "archived": false,
+    "description": "The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents."
   }
 }

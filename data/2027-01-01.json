@@ -1,0 +1,111 @@
+{
+  "date": "2027-01-01",
+  "capturedAt": "2027-01-01T15:37:25.672Z",
+  "projects": [
+    {
+      "rank": 1,
+      "repo": "physicsdolphin/nv-uefi-unlocker",
+      "language": "Rust",
+      "stars": 8843,
+      "gained": 1568
+    },
+    {
+      "rank": 2,
+      "repo": "mattpocock/skills",
+      "language": "Shell",
+      "stars": 364293,
+      "gained": 1052
+    },
+    {
+      "rank": 3,
+      "repo": "firecrawl/firecrawl",
+      "language": "TypeScript",
+      "stars": 227941,
+      "gained": 912
+    },
+    {
+      "rank": 4,
+      "repo": "t8y2/motty",
+      "language": "Go",
+      "stars": 6698,
+      "gained": 160
+    },
+    {
+      "rank": 5,
+      "repo": "AlexsJones/llmfit",
+      "language": "Rust",
+      "stars": 42323,
+      "gained": 37
+    },
+    {
+      "rank": 6,
+      "repo": "OpenBMB/MiniCPM-o",
+      "language": "Python",
+      "stars": 28247,
+      "gained": 365
+    },
+    {
+      "rank": 7,
+      "repo": "KeygraphHQ/shannon",
+      "language": "TypeScript",
+      "stars": 56260,
+      "gained": 450
+    },
+    {
+      "rank": 8,
+      "repo": "soxoj/maigret",
+      "language": "Python",
+      "stars": 43436,
+      "gained": 683
+    },
+    {
+      "rank": 9,
+      "repo": "google/osv-scanner",
+      "language": "Go",
+      "stars": 12449,
+      "gained": 160
+    },
+    {
+      "rank": 10,
+      "repo": "LadybirdBrowser/ladybird",
+      "language": "Rust",
+      "stars": 73459,
+      "gained": 168
+    },
+    {
+      "rank": 11,
+      "repo": "unslothai/unsloth",
+      "language": "Python",
+      "stars": 86422,
+      "gained": 244
+    },
+    {
+      "rank": 12,
+      "repo": "huggingface/speech-to-speech",
+      "language": "Python",
+      "stars": 14532,
+      "gained": 225
+    },
+    {
+      "rank": 13,
+      "repo": "hatchet-dev/hatchet",
+      "language": "Go",
+      "stars": 8979,
+      "gained": 313
+    },
+    {
+      "rank": 14,
+      "repo": "NVIDIA/SkillEvaluator",
+      "language": "Python",
+      "stars": 5535,
+      "gained": 153
+    },
+    {
+      "rank": 15,
+      "repo": "DavidHDev/react-bits",
+      "language": "JavaScript",
+      "stars": 56295,
+      "gained": 374
+    }
+  ]
+}

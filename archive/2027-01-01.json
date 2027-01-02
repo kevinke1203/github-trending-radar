@@ -1,0 +1,235 @@
+{
+  "day": "2027-01-01",
+  "capturedAt": "2027-01-01T15:37:25.672Z",
+  "boards": {
+    "gainers": [
+      {
+        "position": 1,
+        "repo": "physicsdolphin/nv-uefi-unlocker",
+        "date": "2027-01-01",
+        "rank": 1,
+        "stars": 8843,
+        "gained": 1568,
+        "streak": 3,
+        "net": 3464,
+        "license": "GPL-2.0"
+      },
+      {
+        "position": 2,
+        "repo": "mattpocock/skills",
+        "date": "2027-01-01",
+        "rank": 2,
+        "stars": 364293,
+        "gained": 1052,
+        "streak": 4,
+        "net": 3930,
+        "license": "MIT"
+      },
+      {
+        "position": 3,
+        "repo": "firecrawl/firecrawl",
+        "date": "2027-01-01",
+        "rank": 3,
+        "stars": 227941,
+        "gained": 912,
+        "streak": 3,
+        "net": 1941,
+        "license": "AGPL-3.0"
+      },
+      {
+        "position": 4,
+        "repo": "soxoj/maigret",
+        "date": "2027-01-01",
+        "rank": 8,
+        "stars": 43436,
+        "gained": 683,
+        "streak": 2,
+        "net": 717,
+        "license": "MIT"
+      },
+      {
+        "position": 5,
+        "repo": "KeygraphHQ/shannon",
+        "date": "2027-01-01",
+        "rank": 7,
+        "stars": 56260,
+        "gained": 450,
+        "streak": 2,
+        "net": 428,
+        "license": "AGPL-3.0"
+      },
+      {
+        "position": 6,
+        "repo": "DavidHDev/react-bits",
+        "date": "2027-01-01",
+        "rank": 15,
+        "stars": 56295,
+        "gained": 374,
+        "streak": 1,
+        "net": null,
+        "license": null
+      },
+      {
+        "position": 7,
+        "repo": "OpenBMB/MiniCPM-o",
+        "date": "2027-01-01",
+        "rank": 6,
+        "stars": 28247,
+        "gained": 365,
+        "streak": 2,
+        "net": 319,
+        "license": "Apache-2.0"
+      },
+      {
+        "position": 8,
+        "repo": "hatchet-dev/hatchet",
+        "date": "2027-01-01",
+        "rank": 13,
+        "stars": 8979,
+        "gained": 313,
+        "streak": 2,
+        "net": 321,
+        "license": "MIT"
+      },
+      {
+        "position": 9,
+        "repo": "unslothai/unsloth",
+        "date": "2027-01-01",
+        "rank": 11,
+        "stars": 86422,
+        "gained": 244,
+        "streak": 1,
+        "net": null,
+        "license": "Apache-2.0"
+      },
+      {
+        "position": 10,
+        "repo": "huggingface/speech-to-speech",
+        "date": "2027-01-01",
+        "rank": 12,
+        "stars": 14532,
+        "gained": 225,
+        "streak": 1,
+        "net": null,
+        "license": "Apache-2.0"
+      }
+    ],
+    "rising": [
+      {
+        "position": 1,
+        "repo": "physicsdolphin/nv-uefi-unlocker",
+        "date": "2027-01-01",
+        "rank": 1,
+        "stars": 8843,
+        "gained": 1568,
+        "share": "17.73%",
+        "streak": 3,
+        "net": 3464,
+        "license": "GPL-2.0"
+      },
+      {
+        "position": 2,
+        "repo": "hatchet-dev/hatchet",
+        "date": "2027-01-01",
+        "rank": 13,
+        "stars": 8979,
+        "gained": 313,
+        "share": "3.49%",
+        "streak": 2,
+        "net": 321,
+        "license": "MIT"
+      },
+      {
+        "position": 3,
+        "repo": "NVIDIA/SkillEvaluator",
+        "date": "2027-01-01",
+        "rank": 14,
+        "stars": 5535,
+        "gained": 153,
+        "share": "2.76%",
+        "streak": 1,
+        "net": null,
+        "license": "Apache-2.0"
+      },
+      {
+        "position": 4,
+        "repo": "t8y2/motty",
+        "date": "2027-01-01",
+        "rank": 4,
+        "stars": 6698,
+        "gained": 160,
+        "share": "2.39%",
+        "streak": 1,
+        "net": null,
+        "license": "Apache-2.0"
+      }
+    ],
+    "lasting": [
+      {
+        "position": 1,
+        "repo": "mattpocock/skills",
+        "date": "2027-01-01",
+        "rank": 2,
+        "stars": 364293,
+        "gained": 1052,
+        "streak": 4,
+        "net": 3930,
+        "license": "MIT"
+      },
+      {
+        "position": 2,
+        "repo": "physicsdolphin/nv-uefi-unlocker",
+        "date": "2027-01-01",
+        "rank": 1,
+        "stars": 8843,
+        "gained": 1568,
+        "streak": 3,
+        "net": 3464,
+        "license": "GPL-2.0"
+      },
+      {
+        "position": 3,
+        "repo": "firecrawl/firecrawl",
+        "date": "2027-01-01",
+        "rank": 3,
+        "stars": 227941,
+        "gained": 912,
+        "streak": 3,
+        "net": 1941,
+        "license": "AGPL-3.0"
+      }
+    ],
+    "china": [
+      {
+        "position": 1,
+        "repo": "bytedance/deer-flow",
+        "date": "2026-12-31",
+        "rank": 9,
+        "stars": 88102,
+        "gained": 403,
+        "streak": 1,
+        "net": null,
+        "origin": {
+          "name": "字节跳动 ByteDance",
+          "url": "https://github.com/bytedance/deer-flow/blob/main/LICENSE"
+        },
+        "license": "MIT"
+      },
+      {
+        "position": 2,
+        "repo": "alibaba/open-code-review",
+        "date": "2026-12-26",
+        "rank": 8,
+        "stars": 61666,
+        "gained": 437,
+        "streak": 4,
+        "net": 1411,
+        "origin": {
+          "name": "阿里巴巴 Alibaba",
+          "url": "https://github.com/alibaba/open-code-review#readme"
+        },
+        "license": "Apache-2.0"
+      }
+    ]
+  }
+}

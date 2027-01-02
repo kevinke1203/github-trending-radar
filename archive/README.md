@@ -1,6 +1,12 @@
 # 开源雷达 · 往期日报
 
-[今日、本周与本月涨星榜](../README.md) · [最新一期](./2026-12-31.md) · [English](./latest.en.md)
+[今日、本周与本月涨星榜](../README.md) · [最新一期](./2027-01-01.md) · [English](./latest.en.md)
+
+## 2027-01
+
+| 日期 | 选读 | 涨星第一 | 新星 | 持续热门 | 国产精选 | 数据 |
+|:---|:---|:---|---:|---:|---:|:---|
+| [2027-01-01](./2027-01-01.md) | [physicsdolphin/nv-uefi-unlocker](https://github.com/physicsdolphin/nv-uefi-unlocker) | [physicsdolphin/nv-uefi-unlocker](https://github.com/physicsdolphin/nv-uefi-unlocker) | [4](./2027-01-01.md#潜力新星榜) | [3](./2027-01-01.md#持续热门榜) | [2](./2027-01-01.md#国产开源精选) | [JSON](./2027-01-01.json) |
 
 ## 2026-12
 

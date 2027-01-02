@@ -1,362 +1,397 @@
 {
   "daily": {
-    "date": "2027-01-01",
-    "capturedAt": "2027-01-01T07:05:45.796Z",
+    "date": "2027-01-02",
+    "capturedAt": "2027-01-02T06:58:04.845Z",
     "projects": [
       {
         "rank": 1,
-        "repo": "0x0funky/agent-sprite-forge",
-        "language": "Python",
-        "stars": 16185,
-        "gained": 1260
+        "repo": "physicsdolphin/nv-uefi-unlocker",
+        "language": "Rust",
+        "stars": 10012,
+        "gained": 1564
       },
       {
         "rank": 2,
         "repo": "mattpocock/skills",
         "language": "Shell",
-        "stars": 363845,
-        "gained": 1489
+        "stars": 365210,
+        "gained": 1051
       },
       {
         "rank": 3,
-        "repo": "KeygraphHQ/shannon",
+        "repo": "firecrawl/firecrawl",
         "language": "TypeScript",
-        "stars": 56108,
-        "gained": 207
+        "stars": 228616,
+        "gained": 909
       },
       {
         "rank": 4,
-        "repo": "opendatalab/MinerU",
-        "language": "Python",
-        "stars": 90763,
-        "gained": 968
+        "repo": "t8y2/motty",
+        "language": "Go",
+        "stars": 7090,
+        "gained": 124
       },
       {
         "rank": 5,
-        "repo": "soxoj/maigret",
-        "language": "Python",
-        "stars": 43131,
-        "gained": 152
+        "repo": "AlexsJones/llmfit",
+        "language": "Rust",
+        "stars": 42578,
+        "gained": 45
       },
       {
         "rank": 6,
-        "repo": "firecrawl/firecrawl",
-        "language": "TypeScript",
-        "stars": 227592,
-        "gained": 1189
+        "repo": "OpenBMB/MiniCPM-o",
+        "language": "Python",
+        "stars": 28444,
+        "gained": 362
       },
       {
         "rank": 7,
-        "repo": "shinyobjectz/raea",
+        "repo": "KeygraphHQ/shannon",
         "language": "TypeScript",
-        "stars": 9849,
-        "gained": 318
+        "stars": 56570,
+        "gained": 444
       },
       {
         "rank": 8,
-        "repo": "hatchet-dev/hatchet",
-        "language": "Go",
-        "stars": 8846,
-        "gained": 35
+        "repo": "soxoj/maigret",
+        "language": "Python",
+        "stars": 43944,
+        "gained": 684
       },
       {
         "rank": 9,
-        "repo": "bytedance/deer-flow",
-        "language": "Python",
-        "stars": 88419,
-        "gained": 376
+        "repo": "google/osv-scanner",
+        "language": "Go",
+        "stars": 12738,
+        "gained": 144
       },
       {
         "rank": 10,
-        "repo": "physicsdolphin/nv-uefi-unlocker",
+        "repo": "LadybirdBrowser/ladybird",
         "language": "Rust",
-        "stars": 8099,
-        "gained": 1774
+        "stars": 73712,
+        "gained": 161
       },
       {
         "rank": 11,
-        "repo": "OpenBMB/MiniCPM-o",
+        "repo": "unslothai/unsloth",
         "language": "Python",
-        "stars": 28139,
-        "gained": 213
+        "stars": 86699,
+        "gained": 200
+      },
+      {
+        "rank": 12,
+        "repo": "huggingface/speech-to-speech",
+        "language": "Python",
+        "stars": 14888,
+        "gained": 195
+      },
+      {
+        "rank": 13,
+        "repo": "hatchet-dev/hatchet",
+        "language": "Go",
+        "stars": 9225,
+        "gained": 309
+      },
+      {
+        "rank": 14,
+        "repo": "NVIDIA/SkillEvaluator",
+        "language": "Python",
+        "stars": 6052,
+        "gained": 177
+      },
+      {
+        "rank": 15,
+        "repo": "DavidHDev/react-bits",
+        "language": "JavaScript",
+        "stars": 56937,
+        "gained": 397
       }
     ]
   },
   "weekly": {
-    "date": "2027-01-01",
-    "capturedAt": "2027-01-01T07:05:46.455Z",
+    "date": "2027-01-02",
+    "capturedAt": "2027-01-02T06:42:56.298Z",
     "projects": [
       {
         "rank": 1,
-        "repo": "Thysrael/Horizon",
+        "repo": "0x0funky/agent-sprite-forge",
         "language": "Python",
-        "stars": 25051,
-        "gained": 8402
+        "stars": 16833,
+        "gained": 9273
       },
       {
         "rank": 2,
-        "repo": "0x0funky/agent-sprite-forge",
+        "repo": "Thysrael/Horizon",
         "language": "Python",
-        "stars": 16185,
-        "gained": 8531
+        "stars": 25345,
+        "gained": 7767
       },
       {
         "rank": 3,
-        "repo": "kalil0321/reverse-api-engineer",
+        "repo": "opendatalab/MinerU",
         "language": "Python",
-        "stars": 17554,
-        "gained": 7424
+        "stars": 91089,
+        "gained": 5320
       },
       {
         "rank": 4,
-        "repo": "opendatalab/MinerU",
+        "repo": "kalil0321/reverse-api-engineer",
         "language": "Python",
-        "stars": 90763,
-        "gained": 4706
+        "stars": 18580,
+        "gained": 7012
       },
       {
         "rank": 5,
-        "repo": "Panniantong/Agent-Reach",
+        "repo": "BitterSecurity/Decepticon",
         "language": "Python",
-        "stars": 131875,
-        "gained": 8475
+        "stars": 34485,
+        "gained": 9949
       },
       {
         "rank": 6,
-        "repo": "BitterSecurity/Decepticon",
+        "repo": "Panniantong/Agent-Reach",
         "language": "Python",
-        "stars": 33366,
-        "gained": 9499
+        "stars": 132334,
+        "gained": 8655
       },
       {
         "rank": 7,
-        "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
-        "language": "Python",
-        "stars": 177509,
-        "gained": 8164
+        "repo": "anhao/ai-pose-gallery-zh",
+        "language": "TypeScript",
+        "stars": 14054,
+        "gained": 2851
       },
       {
         "rank": 8,
-        "repo": "anhao/ai-pose-gallery-zh",
-        "language": "TypeScript",
-        "stars": 13807,
-        "gained": 2643
+        "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+        "language": "Python",
+        "stars": 178114,
+        "gained": 6816
       },
       {
         "rank": 9,
-        "repo": "sergebulaev/linkedin-skills",
-        "language": "Python",
-        "stars": 9827,
-        "gained": 2947
+        "repo": "shinyobjectz/raea",
+        "language": "TypeScript",
+        "stars": 10402,
+        "gained": 3557
       },
       {
         "rank": 10,
-        "repo": "shinyobjectz/raea",
-        "language": "TypeScript",
-        "stars": 9849,
-        "gained": 2488
+        "repo": "sergebulaev/linkedin-skills",
+        "language": "Python",
+        "stars": 10003,
+        "gained": 3072
       },
       {
         "rank": 11,
-        "repo": "Gamer92000/echo-dot-assist",
-        "language": "C",
-        "stars": 4854,
-        "gained": 1532
+        "repo": "OpenBMB/VoxCPM",
+        "language": "Python",
+        "stars": 47318,
+        "gained": 2621
       },
       {
         "rank": 12,
-        "repo": "google/or-tools",
-        "language": "C++",
-        "stars": 17059,
-        "gained": 2299
+        "repo": "bytedance/deer-flow",
+        "language": "Python",
+        "stars": 88673,
+        "gained": 1784
       },
       {
         "rank": 13,
-        "repo": "ccch1mneyyy/dsh-Go",
-        "language": "Dart",
-        "stars": 87730,
-        "gained": 13294
+        "repo": "Gamer92000/echo-dot-assist",
+        "language": "C",
+        "stars": 4971,
+        "gained": 1356
       },
       {
         "rank": 14,
-        "repo": "Leonxlnx/cinetic",
-        "language": "TypeScript",
-        "stars": 17055,
-        "gained": 4689
+        "repo": "NVIDIA/warp",
+        "language": "Python",
+        "stars": 9109,
+        "gained": 1550
       }
     ]
   },
   "monthly": {
-    "date": "2027-01-01",
-    "capturedAt": "2027-01-01T07:05:46.825Z",
+    "date": "2027-01-02",
+    "capturedAt": "2027-01-02T06:42:56.676Z",
     "projects": [
       {
         "rank": 1,
         "repo": "BitterSecurity/Decepticon",
         "language": "Python",
-        "stars": 33366,
-        "gained": 26025
+        "stars": 34485,
+        "gained": 26819
       },
       {
         "rank": 2,
-        "repo": "jesdga95/basalt",
-        "language": "C++",
-        "stars": 11490,
-        "gained": 8937
+        "repo": "Leonxlnx/cinetic",
+        "language": "TypeScript",
+        "stars": 17431,
+        "gained": 15627
       },
       {
         "rank": 3,
-        "repo": "Leonxlnx/cinetic",
-        "language": "TypeScript",
-        "stars": 17055,
-        "gained": 15206
+        "repo": "jesdga95/basalt",
+        "language": "C++",
+        "stars": 11705,
+        "gained": 9088
       },
       {
         "rank": 4,
         "repo": "0x0funky/agent-sprite-forge",
         "language": "Python",
-        "stars": 16185,
-        "gained": 9413
+        "stars": 16833,
+        "gained": 10223
       },
       {
         "rank": 5,
         "repo": "langbot-app/LangBot",
         "language": "Python",
-        "stars": 28337,
-        "gained": 9119
+        "stars": 28484,
+        "gained": 9245
       },
       {
         "rank": 6,
-        "repo": "google-gemini/demolab",
-        "language": "JavaScript",
-        "stars": 12320,
-        "gained": 8854
+        "repo": "stablyai/orca",
+        "language": "TypeScript",
+        "stars": 230351,
+        "gained": 81861
       },
       {
         "rank": 7,
         "repo": "BaaRai/ARTEX",
         "language": "Go",
-        "stars": 61190,
-        "gained": 34539
+        "stars": 62056,
+        "gained": 34058
       },
       {
         "rank": 8,
-        "repo": "stablyai/orca",
-        "language": "TypeScript",
-        "stars": 228693,
-        "gained": 82420
+        "repo": "Thysrael/Horizon",
+        "language": "Python",
+        "stars": 25345,
+        "gained": 9857
       },
       {
         "rank": 9,
-        "repo": "Thysrael/Horizon",
-        "language": "Python",
-        "stars": 25051,
-        "gained": 9553
+        "repo": "google-gemini/demolab",
+        "language": "JavaScript",
+        "stars": 12528,
+        "gained": 8586
       },
       {
         "rank": 10,
         "repo": "openai/plugins",
         "language": "JavaScript",
-        "stars": 13772,
-        "gained": 5392
+        "stars": 13845,
+        "gained": 5453
       },
       {
         "rank": 11,
         "repo": "artemnovitckii/claude-animation-skills",
         "language": "HTML",
-        "stars": 4827,
-        "gained": 3224
+        "stars": 5096,
+        "gained": 3323
       },
       {
         "rank": 12,
         "repo": "kalil0321/reverse-api-engineer",
         "language": "Python",
-        "stars": 17554,
-        "gained": 12054
+        "stars": 18580,
+        "gained": 13093
       },
       {
         "rank": 13,
         "repo": "google-gemini/gemini-skills",
         "language": "Python",
-        "stars": 8909,
-        "gained": 3932
+        "stars": 9002,
+        "gained": 3993
       },
       {
         "rank": 14,
-        "repo": "VoltAgent/awesome-design-md",
-        "language": null,
-        "stars": 150007,
-        "gained": 20367
+        "repo": "fastrepl/anarlog",
+        "language": "Rust",
+        "stars": 15593,
+        "gained": 5578
       },
       {
         "rank": 15,
         "repo": "ccch1mneyyy/dsh-Go",
         "language": "Dart",
-        "stars": 87730,
-        "gained": 54433
+        "stars": 89121,
+        "gained": 54919
       },
       {
         "rank": 16,
-        "repo": "mksglu/context-mode",
-        "language": "JavaScript",
-        "stars": 45484,
-        "gained": 11107
+        "repo": "cursor/plugins",
+        "language": "TypeScript",
+        "stars": 34561,
+        "gained": 13642
       },
       {
         "rank": 17,
-        "repo": "cursor/plugins",
-        "language": "TypeScript",
-        "stars": 34048,
-        "gained": 13327
+        "repo": "VoltAgent/awesome-design-md",
+        "language": null,
+        "stars": 150474,
+        "gained": 20557
       },
       {
         "rank": 18,
         "repo": "wondelai/skills",
         "language": "Shell",
-        "stars": 4988,
-        "gained": 2060
+        "stars": 5135,
+        "gained": 2209
       },
       {
         "rank": 19,
-        "repo": "MengTo/Skills",
-        "language": "HTML",
-        "stars": 14877,
-        "gained": 6148
+        "repo": "mksglu/context-mode",
+        "language": "JavaScript",
+        "stars": 45676,
+        "gained": 11168
       },
       {
         "rank": 20,
-        "repo": "thesysdev/openui",
-        "language": "TypeScript",
-        "stars": 29249,
-        "gained": 13544
+        "repo": "MengTo/Skills",
+        "language": "HTML",
+        "stars": 15032,
+        "gained": 6186
       },
       {
         "rank": 21,
         "repo": "shanraisshan/claude-code-best-practice",
         "language": "HTML",
-        "stars": 77427,
-        "gained": 8042
+        "stars": 77607,
+        "gained": 8161
       },
       {
         "rank": 22,
-        "repo": "unslothai/unsloth",
-        "language": "Python",
-        "stars": 86295,
-        "gained": 5869
+        "repo": "thesysdev/openui",
+        "language": "TypeScript",
+        "stars": 29494,
+        "gained": 13793
       },
       {
         "rank": 23,
-        "repo": "Wan-Video/Wan2.2",
+        "repo": "unslothai/unsloth",
         "language": "Python",
-        "stars": 21837,
-        "gained": 2760
+        "stars": 86693,
+        "gained": 6034
       },
       {
         "rank": 24,
+        "repo": "Wan-Video/Wan2.2",
+        "language": "Python",
+        "stars": 21963,
+        "gained": 2867
+      },
+      {
+        "rank": 25,
         "repo": "sickn33/agentic-awesome-skills",
         "language": "Python",
-        "stars": 56193,
-        "gained": 5710
+        "stars": 56272,
+        "gained": 5753
       }
     ]
   },
@@ -373,29 +408,41 @@
       "zh": "烟火是知识基础设施 让你的代理商更聪明",
       "en": "Firecrawl is the knowledge infrastructure to make your agents smarter"
     },
-    "bytedance/deer-flow": {
-      "zh": "开放源远端超高级代理系统 研究、代码和创造",
-      "en": "An open-source long-horizon SuperAgent harness that researches, codes, and creates"
-    },
-    "shinyobjectz/raea": {
-      "zh": "任何信息发送引擎: 告诉您的AI 做什么",
-      "en": "Render Anything Engine: tell your AI what to make"
-    },
-    "openbmb/minicpm-o": {
-      "zh": "边思考边说话边思考边演",
-      "en": "See, listen, and speak while thinking and acting"
+    "soxoj/maigret": {
+      "zh": ",从30K网站上按用户名收集一个人的档案材料",
+      "en": "🕵️ ♂️ Collect a dossier on a person by username from 30K websites"
     },
     "keygraphhq/shannon": {
       "zh": "香农是互联网应用和APP的AI 高级插入器",
       "en": "Shannon is an AI pentester for web applications and APIs"
     },
-    "soxoj/maigret": {
-      "zh": ",从30K网站上按用户名收集一个人的档案材料",
-      "en": "🕵️ ♂️ Collect a dossier on a person by username from 30K websites"
+    "davidhdev/react-bits": {
+      "zh": "动画中最大的开放源图书馆",
+      "en": "The largest open-source library of animated"
+    },
+    "openbmb/minicpm-o": {
+      "zh": "边思考边说话边思考边演",
+      "en": "See, listen, and speak while thinking and acting"
+    },
+    "hatchet-dev/hatchet": {
+      "zh": "用于背景任务、AI代理和持久工作流程的管弦发动机",
+      "en": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows"
+    },
+    "huggingface/speech-to-speech": {
+      "zh": "建立具有开放源码模式的语音代理",
+      "en": "Build voice agents with open-source models"
     },
     "bittersecurity/decepticon": {
       "zh": "红色小组自动打黑代理",
       "en": "Autonomous Hacking Agent for Red Team"
+    },
+    "shinyobjectz/raea": {
+      "zh": "任何信息发送引擎: 告诉您的AI 做什么",
+      "en": "Render Anything Engine: tell your AI what to make"
+    },
+    "anhao/ai-pose-gallery-zh": {
+      "zh": "AI 字符引用工作(ComfyUI 插件)",
+      "en": "Open-source AI Character Reference Workbench & ComfyUI Plugin"
     }
   }
 }
